@@ -1,4 +1,4 @@
-build=2026112815
-url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/koi/KOI_2026112815.zip
-sha256=d8b4ed975217459d855094279f0884a5d2363b32e3c36e606c8e7374ed028e6e
-note=The forecast no longer halves itself on a 2-day period -- day 14 showed half of every number.
+build=2026112816
+url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/koi/KOI_2026112816.zip
+sha256=6b8e31f3ded634c926471c171f0975c5995ddffdcab733c6c65accb88fc678cb
+note=A 2-day period counts as an ordinary day everywhere; no number is scaled by it any more.
