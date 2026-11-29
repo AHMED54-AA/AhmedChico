@@ -1,7 +1,7 @@
-ks_build=2026112904
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026112904.zip
-ks_sha256=954fb2669a8e31df792355eb6ef667bdf36fe3d42aee77b93cc97a316ef62c69
-ks_exe_sha256=7f9849b84bb052f05e5b47e36c40bedee1510682a8ca79b7eba3d800e4a0eb72
+ks_build=2026112905
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026112905.zip
+ks_sha256=f864fca152f1f81182e86606467927fdc8e821f1dcdbfe92622be2dd00078498
+ks_exe_sha256=cdf727b07b9e1f97e1eb656b930028d3dd146a1ba635f073dfb5d3825ab3483f
 cq_build=2026112801
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026112801.zip
 cq_sha256=3266106b6d10315726103430f8609dee160d521934589604e7d8eed71b9cd3d8
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Three quests in the game file have a typo in one of their lines, and each typo used to drop the whole quest; the parser reads the numbers one at a time now. The agent line also says the real reason when MMI is simply off.
+note=Leveling: a ticked box now starts the engine even when the tick came from a profile restore, so the page does not have to be closed and opened again. A dead hero holds the whole tick instead of walking and teleporting into the corpse, Auto Revive is installed once the hero is really in the world, and an NPC that answers a talk with nothing is left alone for a minute.
