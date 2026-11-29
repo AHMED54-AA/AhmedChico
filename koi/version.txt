@@ -1,4 +1,4 @@
-build=2026112814
-url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/koi/KOI_2026112814.zip
-sha256=c8028e1a38a2a45f23f6ca301b70204ec39946342c8ab795dad4b3310e0310e6
-note=Prizes are now the day pool times 10/5/4/2%, the jackpot counts, and the forecast prices each level on its own.
+build=2026112815
+url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/koi/KOI_2026112815.zip
+sha256=d8b4ed975217459d855094279f0884a5d2363b32e3c36e606c8e7374ed028e6e
+note=The forecast no longer halves itself on a 2-day period -- day 14 showed half of every number.
