@@ -1,7 +1,7 @@
-ks_build=2026112901
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026112901.zip
-ks_sha256=c30e97b97b10a0dcf11b73fa3db265d6798f7a62853c32b841f8b40784219d33
-ks_exe_sha256=7e43a80146b2bed6cfe0560ebfd8240e239c419a781deaedcb550cc706392d0d
+ks_build=2026112902
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026112902.zip
+ks_sha256=48fe84c1306f721a31824d4ca7c94b96ba303ac9d4f2f2538d562ed70d32a714
+ks_exe_sha256=a85d69448fe06977067896b2ea3127f72ab70abb8d493b53e0d67bdfc75333ec
 cq_build=2026112801
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026112801.zip
 cq_sha256=3266106b6d10315726103430f8609dee160d521934589604e7d8eed71b9cd3d8
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=The leveling list is simpler: no template to pick and no queue to set up - a page with the leveler Auto Spare ticked just pulls its next account from it, and Show list reports who finished, who was banned and who is gone with the passwords in clear.
+note=Spare lists: pick many accounts at once, mark them for leveling right in the Add box, and set the finish as a rebirth AND a level - on a 3rd-class server level 120 at reborn 0 is not the same place as level 120 at reborn 1.
