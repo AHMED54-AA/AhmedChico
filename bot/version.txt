@@ -1,7 +1,7 @@
-ks_build=2026112905
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026112905.zip
-ks_sha256=f864fca152f1f81182e86606467927fdc8e821f1dcdbfe92622be2dd00078498
-ks_exe_sha256=cdf727b07b9e1f97e1eb656b930028d3dd146a1ba635f073dfb5d3825ab3483f
+ks_build=2026120201
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120201.zip
+ks_sha256=33564b93317dba43859081a5d22949da956b68c5bad26268597ad468d75ea4ad
+ks_exe_sha256=5c3721da6cacac093965b7b3106de7630c4de6802d46fdd286b3d5dadba3a9fa
 cq_build=2026112801
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026112801.zip
 cq_sha256=3266106b6d10315726103430f8609dee160d521934589604e7d8eed71b9cd3d8
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Leveling: a ticked box now starts the engine even when the tick came from a profile restore, so the page does not have to be closed and opened again. A dead hero holds the whole tick instead of walking and teleporting into the corpse, Auto Revive is installed once the hero is really in the world, and an NPC that answers a talk with nothing is left alone for a minute.
+note=Leveling's Auto Spare works: the account that finishes its route hands the page over to the next account in the leveling list, and a spare that takes a page over now comes up with the settings already running instead of needing the account closed and opened again. The hunt map has marked areas - circles, separated shapes or a brush, each one carrying its own map - and its Clear, Undo and Around-me buttons are back on screen. Auto Get Revenant Pack now runs at any level, not only at level 1. A script's ConfigureHunt keys autoXP, autoRange and autoStuffSwitch do real work instead of being accepted and ignored. Optimize Game's heavy switches are held back while a client is hunting or levelling, so they can no longer empty the map or freeze what the bot reads. Plus clearer logs: the jump wait no longer flaps between 800 ms and off, a step that holds the tick says why, repeated memory-read errors are said once with their meaning, and a UI stall reports whether anything we run accounts for it.
