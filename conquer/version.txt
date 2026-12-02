@@ -7,5 +7,5 @@ note=Server picker + ms clock (game 3123). The setup now also installs the Engli
 setup_build=2026120202
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/conquer/Conquer_Setup_2026120202.exe
 setup_sha256=d29a1e726bf8363d24c459b30c1f02400ceeb115df1eab4b929a552052cbe113
-ini_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/conquer/Server_Cn_Res_2026120201.ini
+ini_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/conquer/Server_Cn_Res_2026120202.ini
 ini_sha256=7aa11672f7be5ce0235cbfeb520cdd1b83d63eca3b6d548e28c0705e474c58ad
