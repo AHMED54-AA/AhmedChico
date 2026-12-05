@@ -1,7 +1,7 @@
-ks_build=2026120518
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120518.zip
-ks_sha256=3e3809d1794ba4c17aaecfee9491808594c1d9257b886f1115a8e8ec7b98410b
-ks_exe_sha256=7b7ecbed503744f35ff8378fe62b7cae04087deac4341ab23cddca8826f760e4
+ks_build=2026120519
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120519.zip
+ks_sha256=f7b9130f8ed160fbff5059c562629923471fc6631bf41b0df01a8cc41c922bed
+ks_exe_sha256=e2080d17178aaf664c6f528ae45ef2532ea9925650a861e3748e0bad91d6e013
 cq_build=2026112801
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026112801.zip
 cq_sha256=3266106b6d10315726103430f8609dee160d521934589604e7d8eed71b9cd3d8
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Adds a "Follow Current Tile" option to Adv Hunt. Tick it and the hero is redrawn on its real tile while Advanced Hunt runs, so a packet-jumped character is no longer seen frozen in place. It is OFF by default and changes nothing about the jump, the path or looting -- it only adds the on-screen redraw. Which effect does the redraw is the "Follow effect" picker on the Scripts page (AirKick, a quiet Heal glow, or a light Bless aura), and the choice is saved with the profile. Also includes the redesigned update card, the built-in script picker ("2nd reborn quest full one", 40k stage fixed), and the fix that stops a saved profile from losing the script.
+note=Makes "Follow Current Tile" actually move the hero. The on-screen character only follows now because the client repositions the hero for one specific effect; the earlier builds sent the wrong one, so the hero stayed frozen while the bot moved underneath. This build sends the right one, so with Follow Current Tile ticked (Adv Hunt) or a packet-jump script running, the character is drawn on its real tile. The "Follow effect" picker on the Scripts page is now an OPTIONAL extra flourish (None by default; Heal glow or Bless aura) -- it no longer carries the movement. Follow Current Tile is still OFF by default and changes nothing about the jump, path or looting. Also includes the redesigned update card, the built-in script picker ("2nd reborn quest full one", 40k stage fixed), and the saved-profile script fix.
