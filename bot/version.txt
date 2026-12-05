@@ -1,7 +1,7 @@
-ks_build=2026120513
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120513.zip
-ks_sha256=c0cd931bea5e82a30eef18f9481743b6456fbf95fe42e5b5de3b0f03c20aaa29
-ks_exe_sha256=a12f75b2781cf9f324dfd964a6f682c0af045b1640a0ee5639b400a01f071a46
+ks_build=2026120514
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120514.zip
+ks_sha256=f9da66d208fabadc34128b4b992ff1e66b2c20ac91ed6ded80a83785823d999f
+ks_exe_sha256=c2df1a27760aadf7537bfac8bc1fc0a675d24de326c0792259be834541dff9a9
 cq_build=2026112801
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026112801.zip
 cq_sha256=3266106b6d10315726103430f8609dee160d521934589604e7d8eed71b9cd3d8
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=The view-refresh that keeps the hero drawn on its real tile during the Second-Quest (Sanad) hunt now actually reaches the client. It was being dropped "no agent link": the client-bound send path needs the agent link, which is not alive in the memory-attach setup, and unlike the server-bound path it had no fallback. It now falls back to the game's own inbound dispatcher (PROCESS_MSG, run on the game UI thread), the same path NEW_ROLE hand-off uses. So RefreshLocation during the packet-jump hunt now redraws the hero where he really stands and the user can see where the character is. Movement, loot and melee are unchanged from the previous build (packet jump, exactly as Advanced Hunt).
+note=The hero view-refresh during the Second-Quest (Sanad) hunt is now sent only when the hero's tile actually changes, and at most every 400 ms, instead of on every jump send. The first version flooded the client with MsgMagicEffect 2422 several times a second even while the hero stood still swinging. A redraw is only needed when the hero has moved. Movement, loot and melee are unchanged (packet jump, exactly as Advanced Hunt). Note for the Sanad script itself (edit the Lua, no new client needed): the 40k stage used a narrow focus monster list that skipped most monsters in the zone, so the hero wandered the whole map looking for the few focus types, the kill counter crawled, and the long cross-map jumping got the client disconnected; dropping the focus (keeping only the crystal/boss blacklist) kills everything in the zone and fixes both.
