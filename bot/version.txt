@@ -1,7 +1,7 @@
-ks_build=2026120502
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120502.zip
-ks_sha256=8af51a0ec12b6ba6548def0340ca4869e323e5de55b3da69c4c7fc7f5b6fdeb3
-ks_exe_sha256=928300e6eb7eb071e4d2850db4ac6b8614f93b9041aa679462975c1cf6f8a4fd
+ks_build=2026120503
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120503.zip
+ks_sha256=f0e98112c21c1bc5abd02a281a8ac20f84d18637163a7d0b56add71bb5d7e5ab
+ks_exe_sha256=c87ade397ae57f6ee6f99cad0705cb6d7ccaa1c57e293f8b6dda30892ba48feb
 cq_build=2026112801
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026112801.zip
 cq_sha256=3266106b6d10315726103430f8609dee160d521934589604e7d8eed71b9cd3d8
