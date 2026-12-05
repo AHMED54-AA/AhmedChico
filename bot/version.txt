@@ -1,7 +1,7 @@
-ks_build=2026120511
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120511.zip
-ks_sha256=b8fe4075e612db663e772daca34483da1099da6ae3c9fc29b93b138b556d8a57
-ks_exe_sha256=62698157d37535341c2d667cf04f07f5678aa036ae1d9c08df14148e0c2aae1c
+ks_build=2026120512
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120512.zip
+ks_sha256=5cb629a1d5c31b5cdf772b2e452025608ade4460d7e4c93729e78f7dee6a73bb
+ks_exe_sha256=9f3487d23f75486f9c062aab194ad70aa8c5307167d3fba650d6ac889aa3dc1b
 cq_build=2026112801
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026112801.zip
 cq_sha256=3266106b6d10315726103430f8609dee160d521934589604e7d8eed71b9cd3d8
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Looting now uses the path-smoothed native travel instead of a single long jump. A drop within 13 tiles was being reached with one native jump, which the game refuses when the straight line crosses a wall (the packet jump is resolved by the server, the native jump is not), so the hero jittered beside the loot without reaching it. In native mode the loot step now walks to the drop through the same coalesced A* route the movement uses, so it reaches loot behind a corner and picks it up. The packet path (Advanced Hunt) keeps the single jump, byte-for-byte. The native movement path-smoothing from the previous build is unchanged.
+note=The Second-Quest (Sanad) script moves with the packet jump again -- the same proven movement Advanced Hunt uses, so pathfinding, landing beside a monster, loot and cadence all behave exactly as Advanced Hunt does. The native jump could not match it: the game refuses a jump whose straight line crosses a wall (the packet jump is resolved by the server, the native jump is not), which left the hero stuck re-planning the same refused hop. To keep the user able to see where the hero really is on screen -- the packet jump moves the hero on the server but the client only tile-sets our own hero, so it can look frozen on an old tile -- the script hunt now redraws the hero on its real tile on each hop (RefreshLocation, throttled). This view-refresh and the native override are both cleared when the hunt stops, so a later Advanced Hunt on the same client is byte-for-byte unchanged.
