@@ -1,7 +1,7 @@
-ks_build=2026120519
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120519.zip
-ks_sha256=f7b9130f8ed160fbff5059c562629923471fc6631bf41b0df01a8cc41c922bed
-ks_exe_sha256=e2080d17178aaf664c6f528ae45ef2532ea9925650a861e3748e0bad91d6e013
+ks_build=2026120520
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120520.zip
+ks_sha256=ecc8ae4a23bbf8a34ecf5726115ea4856af9e3520b1b75bf1db1896d41a54419
+ks_exe_sha256=69ca6a9e5b658651ff40c6d22967309775957f8d67bcce7e446f0c719dda8456
 cq_build=2026112801
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026112801.zip
 cq_sha256=3266106b6d10315726103430f8609dee160d521934589604e7d8eed71b9cd3d8
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Makes "Follow Current Tile" actually move the hero. The on-screen character only follows now because the client repositions the hero for one specific effect; the earlier builds sent the wrong one, so the hero stayed frozen while the bot moved underneath. This build sends the right one, so with Follow Current Tile ticked (Adv Hunt) or a packet-jump script running, the character is drawn on its real tile. The "Follow effect" picker on the Scripts page is now an OPTIONAL extra flourish (None by default; Heal glow or Bless aura) -- it no longer carries the movement. Follow Current Tile is still OFF by default and changes nothing about the jump, path or looting. Also includes the redesigned update card, the built-in script picker ("2nd reborn quest full one", 40k stage fixed), and the saved-profile script fix.
+note=Fixes the Second-Quest script's 9-laps stage and the 40k stalls, and adds disconnect diagnostics. In the 9-laps stage the hero no longer ignores everything but the lap target: it clears the regular monsters in a 15-tile range around the lap spot so the target can appear, holds a point two tiles off the target tile so it never blocks the spawn, and kills the target when it shows. The 40k stage now hunts a 200-tile zone instead of 700 (the whole map), so the hero stops wandering far and standing still. The disconnect watch now records each jump's from/to and distance, so the next drop shows whether far jumps caused it. The built-in "2nd reborn quest full one" carries these script fixes. Follow Current Tile and the Follow-effect picker are unchanged from the previous build.
