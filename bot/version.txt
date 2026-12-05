@@ -1,7 +1,7 @@
-ks_build=2026120505
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120505.zip
-ks_sha256=2bea708047fe1c2403454497954050bbe632fe72ddb240e265e6f38cf33c9ad2
-ks_exe_sha256=b18cf41ba1e3c12f4b347810a1b756c2238509849c1d555cff6d2897a64f8c2b
+ks_build=2026120510
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120510.zip
+ks_sha256=5cf97d4422ce5bc7bc0edc564bbc3bfc6cbd98d0bb49834a12fc02396c1ad1cf
+ks_exe_sha256=8837d131e4c9a2d5040f342fd443343d0431bb753f7bf244ab5c87677706270c
 cq_build=2026112801
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026112801.zip
 cq_sha256=3266106b6d10315726103430f8609dee160d521934589604e7d8eed71b9cd3d8
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=The Second-Quest (Sanad) Lua script now moves with the game's own native jump instead of the packet jump. Every hop the hunt makes is sent through the client's own JumpTo, so the character visibly jumps from tile to tile the way a player would, and it reaches monsters it used to stand short of: the packet jump the server sometimes refused left the hero parked a few tiles away, swinging at nothing, which is why a monster in the middle of the area was not being killed. Only the movement send changed; the pathfinding, the attack reach, the swing cadence, the loot and the melee are exactly as before, and nothing in Advanced Hunt was touched (its jump is still the packet jump). Native jump is opt-in per script through the new nativeJump flag on ConfigureHunt, which the Second-Quest script now sets for every one of its hunt stages.
+note=Native-jump movement for the Second-Quest (Sanad) script is now path-smoothed. The route is planned with a small A* step so it hugs walls, then consecutive nodes that share a clear straight walkable line are merged into one long native jump (up to 18 tiles). Open ground gives long smooth jumps like the packet jump looked, and a wall shortens the jump by itself, so the hero no longer makes pointless tiny hops, no longer asks for a jump the game refuses with the on-screen "cannot jump that far", and no longer gets stuck a few tiles short of a monster or a drop. Only the native movement path changed; the A* pathfinding source, the attack reach, the swing cadence, the loot and the melee are exactly as before, and nothing in Advanced Hunt was touched (its jump is still the packet jump, byte-for-byte).
