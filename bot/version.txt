@@ -1,7 +1,7 @@
-ks_build=2026120515
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120515.zip
-ks_sha256=3b7c516b1b143e0c0714f2d55aba8d078665b2e6f8e3cf1dd836270a5f690999
-ks_exe_sha256=0d7492b1d7fc77ddc5223fa4499d32378842e6df3e86fe2e4f6b41dff67cf216
+ks_build=2026120516
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120516.zip
+ks_sha256=f68512b86842cf38201b803cb0be91454f430dcb9eb13fa9f94531df0665e931
+ks_exe_sha256=5284e9b56bca0c65143ac03574bfab2240cddd2d57c750972c3a548bcb12b557
 cq_build=2026112801
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026112801.zip
 cq_sha256=3266106b6d10315726103430f8609dee160d521934589604e7d8eed71b9cd3d8
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Fixes the Lua script being lost when a profile is saved. The script editor keeps its text in a native window, which is thrown away when the page's handle is released to stay under the handle budget, so a profile saved while the Scripts page was not open stored an empty script. The source is now cached while the editor is alive and restored when it comes back, so a save always keeps the real script. Movement, loot, melee and the hero view-refresh are unchanged from the previous build.
+note=Adds a built-in script picker to the Scripts page: a combo box with "2nd reborn quest full one" that drops the ready-made Second-Quest (Sanad) script straight into the editor, so there is no copy-paste by hand. The script is bundled inside the program and already has the 40k stage fixed (it kills every monster in the zone instead of a narrow focus list that made the hero wander, stall, and disconnect). Also keeps the previous build's fix that stops a saved profile from losing the script. The hero view-refresh (so the character is visible on its real tile) has been in since build 2026120513; a machine that still cannot see the hero was never actually updated past the earlier broken release zips -- update it to this build.
