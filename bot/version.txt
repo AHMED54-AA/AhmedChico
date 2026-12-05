@@ -1,7 +1,7 @@
-ks_build=2026120520
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120520.zip
-ks_sha256=ecc8ae4a23bbf8a34ecf5726115ea4856af9e3520b1b75bf1db1896d41a54419
-ks_exe_sha256=69ca6a9e5b658651ff40c6d22967309775957f8d67bcce7e446f0c719dda8456
+ks_build=2026120521
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120521.zip
+ks_sha256=f04c65deccf544f9224c113bd8923c4295488b0a5fe84edb4236944a44837fbc
+ks_exe_sha256=2d4e904396afce133589108ee03fd19cb100c8deebf46dd84adfebc9dada853c
 cq_build=2026112801
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026112801.zip
 cq_sha256=3266106b6d10315726103430f8609dee160d521934589604e7d8eed71b9cd3d8
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Fixes the Second-Quest script's 9-laps stage and the 40k stalls, and adds disconnect diagnostics. In the 9-laps stage the hero no longer ignores everything but the lap target: it clears the regular monsters in a 15-tile range around the lap spot so the target can appear, holds a point two tiles off the target tile so it never blocks the spawn, and kills the target when it shows. The 40k stage now hunts a 200-tile zone instead of 700 (the whole map), so the hero stops wandering far and standing still. The disconnect watch now records each jump's from/to and distance, so the next drop shows whether far jumps caused it. The built-in "2nd reborn quest full one" carries these script fixes. Follow Current Tile and the Follow-effect picker are unchanged from the previous build.
+note=Reworks the Second-Quest 9-laps stage so the hero holds its spot. It now stands on the lap spot, kills any monster that comes within a 15-tile range (jumping to it and back), and waits in place when nothing is near instead of jumping around empty ground; the lap target is killed when it appears. The 40k stage hunts the whole map again (the smaller zone did not stop the pauses and only cut the coverage). Also fixes the saved-profile script being wiped: a profile that loaded before the Scripts page was built had its script overwritten by the sample on reopen, which looked like "save profile does not keep the script" -- the editor now builds from the saved script. Follow Current Tile and the Follow-effect picker are unchanged.
