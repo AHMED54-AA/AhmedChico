@@ -1,7 +1,7 @@
-ks_build=2026120523
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120523.zip
-ks_sha256=35795ae61933b10cdce99ff5e4558d27b78438799ea79eef1ca6b63af6300c78
-ks_exe_sha256=3a6ad7866f127fbcef3fa2342cdce98b8bdc5a50ae0d8c64295998b182f92417
+ks_build=2026120524
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120524.zip
+ks_sha256=a8387675008d402ba6fa9477eda0527401c590864a9da032ae24a88a3ef54e40
+ks_exe_sha256=4b67d113613c257616c2f27fb8334389a6f5827648065036323aef02e495ffaf
 cq_build=2026112801
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026112801.zip
 cq_sha256=3266106b6d10315726103430f8609dee160d521934589604e7d8eed71b9cd3d8
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Adds a short diagnostic for Follow Current Tile so a log shows whether its direct position write is reaching the right memory on the clients where it still did nothing: with Follow Current Tile ON it now prints a "follow-tile write" line (where it wrote, the old and new values, and the read-back). Everything else is the same as the previous build: the 9-laps hold-and-return-to-spot, the 40k full-map coverage, the saved-profile script fix, and the memory reposition itself. Follow Current Tile is still OFF by default and never touches the Adv Hunt jump.
+note=Fixes the 9-laps stage so it no longer ignores the lap boss. The boss wanders up to about 16-19 tiles from the lap spot, which fell outside the old 15-tile range, so the hero stood and waited while the boss sat just out of reach; the range is now 25, which covers it, and the hero returns to the exact scripted spot (the old build returned two tiles off). Follow Current Tile's direct memory write is confirmed working on the clients it used to do nothing on. Carries the earlier 9-laps hold-and-return, 40k full-map coverage, and the saved-profile script fix. Follow Current Tile is OFF by default and never touches the Adv Hunt jump.
