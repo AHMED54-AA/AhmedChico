@@ -1,7 +1,7 @@
-ks_build=2026120604
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120604.zip
-ks_sha256=9b30102bedde53eec35990e7e9716285a395e2fbcb0fd73da0a1a1b2fd8ac83f
-ks_exe_sha256=a4f974fbac709650791cf3b0a8b70acf235b61ec67cb8c7e44e347f92bca4b39
+ks_build=2026120605
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120605.zip
+ks_sha256=10582b78493bfddbe1a32a5edeb713cbba97b271bdd908ee30dbc01724044d30
+ks_exe_sha256=da4368bd080cb43eb60a92d99ac03e7ebad78beb69533cd8993b2d707b61809b
 cq_build=2026112801
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026112801.zip
 cq_sha256=3266106b6d10315726103430f8609dee160d521934589604e7d8eed71b9cd3d8
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Puts the Neutralize switch and its Jump gap slider in the offline Profile Editor too, on the Leveling tab, so you can set the leveler packet-jump speed without opening the account. It writes the same setting the live leveler page uses (250 to 1500 ms, higher is slower) and governs both the classic and the normal leveler. Only takes effect while Neutralize is on; the Adv Hunt jump is a separate path and is untouched. Carries the live-page Jump gap slider, the leveling-list tidy and wrong-account fix, the offline-edit fix and the leveler-start fix from the previous builds.
+note=Stops the update prompt from coming back after you update. The program's own build number had not been raised with the published builds, so after updating it still read the newer build as "not mine yet" and offered the update again in a loop. The build number now matches the release, so once you are on this build the prompt stays away. Includes everything from the recent builds: the Neutralize Jump gap slider on both the live leveler page and the offline Profile Editor, the leveling-list tidy and wrong-account fix, the offline-edit fix, and the leveler-start fix. The Adv Hunt jump is unchanged.
