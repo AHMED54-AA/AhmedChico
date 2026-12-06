@@ -1,7 +1,7 @@
-ks_build=2026120605
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120605.zip
-ks_sha256=10582b78493bfddbe1a32a5edeb713cbba97b271bdd908ee30dbc01724044d30
-ks_exe_sha256=da4368bd080cb43eb60a92d99ac03e7ebad78beb69533cd8993b2d707b61809b
+ks_build=2026120606
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120606.zip
+ks_sha256=e8495d6ed73219dd00bef70c5e89cd30ceb97f900e03c5c14a743d236a31acfc
+ks_exe_sha256=abb04fa07311037c12954455ecb42d7627d0bf5c616f775a083329f4ea1859dd
 cq_build=2026112801
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026112801.zip
 cq_sha256=3266106b6d10315726103430f8609dee160d521934589604e7d8eed71b9cd3d8
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Stops the update prompt from coming back after you update. The program's own build number had not been raised with the published builds, so after updating it still read the newer build as "not mine yet" and offered the update again in a loop. The build number now matches the release, so once you are on this build the prompt stays away. Includes everything from the recent builds: the Neutralize Jump gap slider on both the live leveler page and the offline Profile Editor, the leveling-list tidy and wrong-account fix, the offline-edit fix, and the leveler-start fix. The Adv Hunt jump is unchanged.
+note=Follow Current Tile now has no on-screen effect by default: the hero is redrawn on its real tile with no magic flash, for both the scripts and Advanced Hunt. You can still choose a Heal glow or Bless aura effect on the Scripts page if you want one; None is the default. Advanced Hunt gains an optional "Slow jump" checkbox with a gap slider; it is off by default, so the jump speed is unchanged unless you turn it on. The leveler now writes its running build number and, if an account ever stops on a step, prints a clear stall line naming that step, so a stuck account can be diagnosed from the log. Includes everything from the recent builds.
