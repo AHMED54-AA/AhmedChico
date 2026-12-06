@@ -1,7 +1,7 @@
-ks_build=2026120603
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120603.zip
-ks_sha256=c5faedf5db591c799891c0a2e2556137437a56f129d481908e191c682d68153b
-ks_exe_sha256=7337e86e5b230b314e3c77cfc4d4e91296f1fc5b229828e5d004982dc9eedaa1
+ks_build=2026120604
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120604.zip
+ks_sha256=9b30102bedde53eec35990e7e9716285a395e2fbcb0fd73da0a1a1b2fd8ac83f
+ks_exe_sha256=a4f974fbac709650791cf3b0a8b70acf235b61ec67cb8c7e44e347f92bca4b39
 cq_build=2026112801
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026112801.zip
 cq_sha256=3266106b6d10315726103430f8609dee160d521934589604e7d8eed71b9cd3d8
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Adds a Jump gap slider to the leveler so the packet-jump speed is yours to set instead of the fixed 500 ms. It sits next to Neutralize and runs from 250 to 1500 ms; higher is slower. It governs both the classic and the normal (3rd) leveler, which share the same movement, so the normal leveler now slows down too instead of always jumping at full speed. It only takes effect while Neutralize is on, and the Adv Hunt jump is a separate path and is untouched. Auto Spare keeps working for both levelers. Carries the leveling-list tidy and wrong-account fix, the offline-edit fix and the leveler-start fix from the previous builds.
+note=Puts the Neutralize switch and its Jump gap slider in the offline Profile Editor too, on the Leveling tab, so you can set the leveler packet-jump speed without opening the account. It writes the same setting the live leveler page uses (250 to 1500 ms, higher is slower) and governs both the classic and the normal leveler. Only takes effect while Neutralize is on; the Adv Hunt jump is a separate path and is untouched. Carries the live-page Jump gap slider, the leveling-list tidy and wrong-account fix, the offline-edit fix and the leveler-start fix from the previous builds.
