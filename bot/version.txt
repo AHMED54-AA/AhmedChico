@@ -1,7 +1,7 @@
-ks_build=2026120602
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120602.zip
-ks_sha256=096231e9b592de665a043d4a0e8083dc24d064994a2eaa32028bc40989eb9668
-ks_exe_sha256=2db77e9c5f84fb6757e813b9fb500495de6c58d343d7285e51ccd7fde39a79b4
+ks_build=2026120603
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120603.zip
+ks_sha256=c5faedf5db591c799891c0a2e2556137437a56f129d481908e191c682d68153b
+ks_exe_sha256=7337e86e5b230b314e3c77cfc4d4e91296f1fc5b229828e5d004982dc9eedaa1
 cq_build=2026112801
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026112801.zip
 cq_sha256=3266106b6d10315726103430f8609dee160d521934589604e7d8eed71b9cd3d8
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Tidies the leveling accounts list and fixes it acting on the wrong account. The list is now grouped and sorted (running, waiting, finished, banned, gone) with a short tag on each row, so it reads at a glance; before, the rows were in no order. More importantly, the list used to map a highlighted row to an account by position in an unsorted list, so once the order changed, Finished/Gone/Remove and the pull could hit a different account than the one you selected; selection is now tied to the row's own account. Also adds a one-line log at the moment an account is auto-pulled for being finished (it prints the reborn and level it actually read against the goal), so a wrong auto-pull can be traced instead of guessed. Carries the offline-edit and leveler-start fixes from the previous build. The Adv Hunt jump is unchanged.
+note=Adds a Jump gap slider to the leveler so the packet-jump speed is yours to set instead of the fixed 500 ms. It sits next to Neutralize and runs from 250 to 1500 ms; higher is slower. It governs both the classic and the normal (3rd) leveler, which share the same movement, so the normal leveler now slows down too instead of always jumping at full speed. It only takes effect while Neutralize is on, and the Adv Hunt jump is a separate path and is untouched. Auto Spare keeps working for both levelers. Carries the leveling-list tidy and wrong-account fix, the offline-edit fix and the leveler-start fix from the previous builds.
