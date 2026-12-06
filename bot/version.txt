@@ -1,7 +1,7 @@
-ks_build=2026120601
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120601.zip
-ks_sha256=2b56619bbc5fc314ba4dca3752d110c7d02d452aff0916b7868836a74c2b07cc
-ks_exe_sha256=92589234e58a524758e12face9b31c7892447c47d405074d5c377ad844690f1d
+ks_build=2026120602
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120602.zip
+ks_sha256=096231e9b592de665a043d4a0e8083dc24d064994a2eaa32028bc40989eb9668
+ks_exe_sha256=2db77e9c5f84fb6757e813b9fb500495de6c58d343d7285e51ccd7fde39a79b4
 cq_build=2026112801
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026112801.zip
 cq_sha256=3266106b6d10315726103430f8609dee160d521934589604e7d8eed71b9cd3d8
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Fixes offline profile edits that were being ignored. When you edited a profile while its account was closed and then opened the account, it came up with the old settings (leveling first of all): the account restored its last live session snapshot and never read the edited profile file. Now, if the profile file is newer than the snapshot, the edited file wins, so your offline changes apply on the next open with nothing else to do. Also strengthens the leveler so it starts without needing a restart: a worker that had ended while the box still read ON is now detected and restarted automatically, on top of the earlier config re-push. Carries all earlier fixes. The Adv Hunt jump is unchanged.
+note=Tidies the leveling accounts list and fixes it acting on the wrong account. The list is now grouped and sorted (running, waiting, finished, banned, gone) with a short tag on each row, so it reads at a glance; before, the rows were in no order. More importantly, the list used to map a highlighted row to an account by position in an unsorted list, so once the order changed, Finished/Gone/Remove and the pull could hit a different account than the one you selected; selection is now tied to the row's own account. Also adds a one-line log at the moment an account is auto-pulled for being finished (it prints the reborn and level it actually read against the goal), so a wrong auto-pull can be traced instead of guessed. Carries the offline-edit and leveler-start fixes from the previous build. The Adv Hunt jump is unchanged.
