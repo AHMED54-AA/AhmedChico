@@ -1,7 +1,7 @@
-ks_build=2026120524
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120524.zip
-ks_sha256=a8387675008d402ba6fa9477eda0527401c590864a9da032ae24a88a3ef54e40
-ks_exe_sha256=4b67d113613c257616c2f27fb8334389a6f5827648065036323aef02e495ffaf
+ks_build=2026120601
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026120601.zip
+ks_sha256=2b56619bbc5fc314ba4dca3752d110c7d02d452aff0916b7868836a74c2b07cc
+ks_exe_sha256=92589234e58a524758e12face9b31c7892447c47d405074d5c377ad844690f1d
 cq_build=2026112801
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026112801.zip
 cq_sha256=3266106b6d10315726103430f8609dee160d521934589604e7d8eed71b9cd3d8
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Fixes the 9-laps stage so it no longer ignores the lap boss. The boss wanders up to about 16-19 tiles from the lap spot, which fell outside the old 15-tile range, so the hero stood and waited while the boss sat just out of reach; the range is now 25, which covers it, and the hero returns to the exact scripted spot (the old build returned two tiles off). Follow Current Tile's direct memory write is confirmed working on the clients it used to do nothing on. Carries the earlier 9-laps hold-and-return, 40k full-map coverage, and the saved-profile script fix. Follow Current Tile is OFF by default and never touches the Adv Hunt jump.
+note=Fixes offline profile edits that were being ignored. When you edited a profile while its account was closed and then opened the account, it came up with the old settings (leveling first of all): the account restored its last live session snapshot and never read the edited profile file. Now, if the profile file is newer than the snapshot, the edited file wins, so your offline changes apply on the next open with nothing else to do. Also strengthens the leveler so it starts without needing a restart: a worker that had ended while the box still read ON is now detected and restarted automatically, on top of the earlier config re-push. Carries all earlier fixes. The Adv Hunt jump is unchanged.
