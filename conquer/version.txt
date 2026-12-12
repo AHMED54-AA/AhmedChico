@@ -1,9 +1,9 @@
-build=2026121201
+build=2026121202
 client=3123
-url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/conquer/Conquer_2026121201.zip
-sha256=27736a51ff30b92834eb216cdae04680dc39f5fe3e1c17eadef241d57bba3e06
-exe_sha256=b6f0c265412ff9da910b79c812bd14e67e8ded6d716c7fe06b94d3db374f3097
-note=Auto Melee pace 70 to 90 ms (fewer wasted packets, less ping spike). Licence gate reads col I (CONQUER).
+url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/conquer/Conquer_2026121202.zip
+sha256=51af4bbc9542c041ddcedf37f548077353ac23550fc164b94abcc438998552e3
+exe_sha256=129c61737b3fcb0a9c6e49a36acd7fec32a4e33e19fedf9b9231e95b329540c1
+note=Auto Melee dedupe: no more archer freeze-in-place when hitting with bow or XP skill.
 setup_build=2026120202
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/conquer/Conquer_Setup_2026120202.exe
 setup_sha256=d29a1e726bf8363d24c459b30c1f02400ceeb115df1eab4b929a552052cbe113
