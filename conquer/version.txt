@@ -1,9 +1,9 @@
-build=2026121101
+build=2026121201
 client=3123
-url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/conquer/Conquer_2026121101.zip
-sha256=ee2bbb96bd9f64ecce92eb5f8a774388cf7baa2639d366e29b781ef6cb12d2a8
-exe_sha256=0792911aa695dc89dee20c4da3181218f75054be63a71b5d63a8279d0a1ea72d
-note=Licence gate baked in. Game verifies your UUID against the licence sheet and reports every login to Discord.
+url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/conquer/Conquer_2026121201.zip
+sha256=27736a51ff30b92834eb216cdae04680dc39f5fe3e1c17eadef241d57bba3e06
+exe_sha256=b6f0c265412ff9da910b79c812bd14e67e8ded6d716c7fe06b94d3db374f3097
+note=Auto Melee pace 70 to 90 ms (fewer wasted packets, less ping spike). Licence gate reads col I (CONQUER).
 setup_build=2026120202
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/conquer/Conquer_Setup_2026120202.exe
 setup_sha256=d29a1e726bf8363d24c459b30c1f02400ceeb115df1eab4b929a552052cbe113
