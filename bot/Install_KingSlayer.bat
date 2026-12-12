@@ -57,7 +57,7 @@ if "%KSDIR:~-1%"=="\" set "KSDIR=%KSDIR:~0,-1%"
 echo   Found: %KSDIR%
 echo.
 
-powershell -NoProfile -ExecutionPolicy Bypass -Command "$f = Join-Path $env:TEMP 'ks_install.ps1'; Invoke-WebRequest -UseBasicParsing 'https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/install_kingslayer.ps1' -OutFile $f; & $f '%KSDIR%'"
+powershell -NoProfile -ExecutionPolicy Bypass -Command "$f = Join-Path $env:TEMP 'ks_install.ps1'; Invoke-WebRequest -UseBasicParsing 'https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/install_kingslayer.ps1?v=%RANDOM%%RANDOM%' -OutFile $f; & $f '%KSDIR%'"
 
 endlocal
 exit /b 0
