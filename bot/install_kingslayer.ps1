@@ -63,7 +63,13 @@ $got = (Get-FileHash $zip -Algorithm SHA256).Hash
 if ($got -ne $want.ToUpper()) { throw "the download does not match its checksum ($got)" }
 Write-Host "Checksum OK"
 
-Get-Process KingSlayer -ErrorAction SilentlyContinue | Stop-Process -Force
+# A process that will not die must not stop the install: Windows lets a RUNNING exe be
+# renamed aside, so the swap below still works. (2026-12-12: Stop-Process threw
+# "Access is denied" on one instance and the whole install died with it.)
+foreach ($p in @(Get-Process KingSlayer -ErrorAction SilentlyContinue)) {
+    try { $p.Kill(); [void]$p.WaitForExit(5000) }
+    catch { Write-Host ("KingSlayer (" + $p.Id + ") would not close -- carrying on") -ForegroundColor Yellow }
+}
 Start-Sleep -Seconds 2
 $exe = Join-Path $dir 'KingSlayer.exe'
 $aside = $exe + '.old-' + (Get-Date -Format 'yyyyMMddHHmmss')
