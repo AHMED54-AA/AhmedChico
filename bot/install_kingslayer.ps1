@@ -1,6 +1,9 @@
 $ErrorActionPreference = 'Stop'
 $here = $args[0]
-Write-Host "KingSlayer installer" -ForegroundColor Cyan
+Write-Host ""
+Write-Host "  KingSlayer installer" -ForegroundColor Cyan
+Write-Host "  ---------------------" -ForegroundColor Cyan
+try {
 
 function Find-BotFolder($here) {
     $p = Get-Process KingSlayer -ErrorAction SilentlyContinue | Select-Object -First 1
@@ -13,12 +16,16 @@ function Find-BotFolder($here) {
 }
 
 $dir = Find-BotFolder $here
-if (-not $dir) {
-    Write-Host "The KingSlayer folder was not found."
-    $dir = Read-Host "Paste the full path of the folder that holds KingSlayer.exe"
+$tries = 0
+while (-not $dir -or -not (Test-Path (Join-Path $dir 'KingSlayer.exe'))) {
+    $tries++
+    if ($tries -gt 3) { throw "the KingSlayer folder was not given" }
+    Write-Host ""
+    Write-Host "The KingSlayer folder was not found by itself." -ForegroundColor Yellow
+    Write-Host "Open the folder that holds KingSlayer.exe, click its address bar, copy the path, and paste it here."
+    $dir = Read-Host "Folder"
+    if ($dir) { $dir = $dir.Trim('"').Trim() }
 }
-$dir = $dir.Trim('"').Trim()
-if (-not (Test-Path (Join-Path $dir 'KingSlayer.exe'))) { throw "KingSlayer.exe is not in $dir" }
 Write-Host "Folder: $dir"
 
 $base = 'https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/'
@@ -47,3 +54,10 @@ $note = Join-Path $dir 'BotInfo\update_pending.txt'
 if (Test-Path $note) { Remove-Item -LiteralPath $note -Force }
 Write-Host ("Installed build " + $build + " -- starting it") -ForegroundColor Green
 Start-Process -FilePath $exe -WorkingDirectory $dir
+}
+catch {
+    Write-Host ""
+    Write-Host ("IT DID NOT INSTALL: " + $_.Exception.Message) -ForegroundColor Red
+}
+Write-Host ""
+[void](Read-Host "Press Enter to close this window")
