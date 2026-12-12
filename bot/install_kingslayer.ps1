@@ -1,5 +1,6 @@
 $ErrorActionPreference = 'Stop'
 $here = $args[0]
+$installed = $false
 Write-Host ""
 Write-Host "  KingSlayer installer" -ForegroundColor Cyan
 Write-Host "  ---------------------" -ForegroundColor Cyan
@@ -52,12 +53,16 @@ Expand-Archive -LiteralPath $zip -DestinationPath $dir -Force
 if (-not (Test-Path $exe)) { Move-Item -LiteralPath $aside -Destination $exe -Force; throw "the new KingSlayer.exe did not arrive -- the old one is back" }
 $note = Join-Path $dir 'BotInfo\update_pending.txt'
 if (Test-Path $note) { Remove-Item -LiteralPath $note -Force }
-Write-Host ("Installed build " + $build + " -- starting it") -ForegroundColor Green
-Start-Process -FilePath $exe -WorkingDirectory $dir
+Write-Host ("Installed build " + $build + " is in place") -ForegroundColor Green
+$installed = $true
+try { Start-Process -FilePath $exe -WorkingDirectory $dir; Write-Host "Starting it ..." -ForegroundColor Green }
+catch { Write-Host ("It is installed, but it could not be started from here: " + $_.Exception.Message) -ForegroundColor Yellow
+        Write-Host "Open KingSlayer yourself and check the build in its title bar." -ForegroundColor Yellow }
 }
 catch {
     Write-Host ""
-    Write-Host ("IT DID NOT INSTALL: " + $_.Exception.Message) -ForegroundColor Red
+    if ($installed) { Write-Host ("Installed, but something after it failed: " + $_.Exception.Message) -ForegroundColor Yellow }
+    else { Write-Host ("IT DID NOT INSTALL: " + $_.Exception.Message) -ForegroundColor Red }
 }
 Write-Host ""
 [void](Read-Host "Press Enter to close this window")
