@@ -1,3 +1,4 @@
+note=2026121290: new on the Combat page: Remove Away (replaces Let Away go), High Performance, Low Graphic Effect, Saddle. Adv Hunt now keeps Remove Player && Monster on while it hunts.
 note=2026121289: the Leveling page has a new look -- a status bar with Start / Stop, three section tabs and option cards in place of the check boxes. The options themselves work as before.
 note=2026121288: An account rests ten minutes after three disconnects inside ten minutes, or twelve disconnects at any spacing. Spread-out drops no longer close it at three.
 note=2026121287: Adv Hunt keeps the drawn area and adds a path button beside it. Area works as before. Path: click points and the account walks the line there and back.
