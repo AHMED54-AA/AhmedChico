@@ -1,7 +1,7 @@
-ks_build=2026121323
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121323.zip
-ks_sha256=b38e744bb2b71d55398e1040c2c1616254679478595704347baa465492bef77d
-ks_exe_sha256=881187aade674bd376dbdf235625cfff7ceb90a92482b112ce65573d509f5765
+ks_build=2026121324
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121324.zip
+ks_sha256=047ed572beda7b0db08cfee76604c96c60ea144245c1907eb3c846b0b106403b
+ks_exe_sha256=5795cfbb1c483a6f110ba3076f06a15249f17b741bb06bc2752f7b496d070fd9
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121323: tidier Settings page -- plain classic checkboxes, one Game (Conquer.exe) group box instead of the three Ar/En/Sp game paths, and the Auto Switch Users options stacked one under another instead of spread across the row.
+note=2026121324: update check now reads the manifest through jsdelivr instead of raw.githubusercontent, which cached by path and ignored the cache-buster, so a new build could stay invisible for minutes. From this build on, releases show up at once. Also carries the 1323 tidy Settings page.
