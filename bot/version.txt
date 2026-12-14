@@ -1,7 +1,7 @@
-ks_build=2026121304
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121304.zip
-ks_sha256=6ff4d2198c523859c6e9e551d4fb72c295c50211d63e6da8412eeed639586c2f
-ks_exe_sha256=1f881f8f2b3e3e3da87f95a5e081816ad1cbc8d08179fc5fe4a57328fd5bb76d
+ks_build=2026121305
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121305.zip
+ks_sha256=b15551c56c31ca4aeaa3dc89b838c1277c10a28641798d19d67d7544a90b4e84
+ks_exe_sha256=f51fa05a2400de09ae5a5a07c5d2017c4c66dcde98453d74c83a8ce4ded10bab
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121304: lighter accounts panel. It now rebuilds and repaints only the rows that actually changed each tick instead of every account every second, cutting the memory churn that made the window heavy with many accounts open.
+note=2026121305: new Auto Switch Users. Right-click a profile or header -> Auto Switch Users -> Turn ON and pick an interval; it rotates the screen (console) across the logged-on Windows users on a timer, the same way the old bot did (tscon). Off by default, nothing changes until you turn it on.
