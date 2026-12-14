@@ -1,7 +1,7 @@
-ks_build=2026121301
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121301.zip
-ks_sha256=50f121317adda97421127f4425adde7c851bdac81325eb88adfdabfe46abcf35
-ks_exe_sha256=8f47106a3348c6e9715364a6123819e25f616bde29e7baae8dde7553e9b2d242
+ks_build=2026121302
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121302.zip
+ks_sha256=979853f7229042143d045b369b102f3d39f692da7ebfb38ef279c86867d30ae4
+ks_exe_sha256=9218b32483bfc9ab770c2d2771be76917bdd366cc35e1511f808ceac013c45b7
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121301: the in-app Update now closes the old copy for certain. It used to leave the program running but invisible, so the update never got put in place and nothing came back; it installs and reopens on its own now. Includes the Show current map and Status changes from 1300.
+note=2026121302: when the program freezes, the log now names the exact timer callback that froze it instead of the generic after_ms wrapper, so a long UI-thread stall can be traced to the feature that caused it. Also carries the 1301 Update close-for-certain fix.
