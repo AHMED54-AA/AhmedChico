@@ -1,7 +1,7 @@
-ks_build=2026121331
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121331.zip
-ks_sha256=754809fe85eafbea4a169ca20420e1be1809f913a8a7841df39185a9bf933123
-ks_exe_sha256=21e9f55032d823034ca8bf5ceb8fe2274733735c6ec520e7e41b55a84fab21ec
+ks_build=2026121332
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121332.zip
+ks_sha256=e28164685d303b4d6b71f2bc4fb13df3681bb4fe8103a33b1cf71e3d64c0e644
+ks_exe_sha256=f251c9585d3519c8d6bfecd8eaaf9735460495585a977d2f2cfa62a954a96856
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121331: during a long network outage the bot no longer stacks a second window on an account that already has a live page. _recycle used to open a replacement page even when the old client refused to close, so over hours the windows piled up far past the account count. It now checks profile_running first, matching the retry driver -- one account, one page.
+note=2026121332: Auto Minimize now has a minutes box next to it. The window you are using (foreground) is left alone until the mouse has been idle for that many minutes, even when the pointer is not over it; every other client window minimizes right away. Default 3 minutes.
