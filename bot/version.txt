@@ -1,7 +1,7 @@
-ks_build=2026121325
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121325.zip
-ks_sha256=60b81dcbbc4878bac2bd78a2fe782374f3524f964d301e16b28e26092585c6fd
-ks_exe_sha256=df63c20b48fa7e4b3126b769b89edaf48991793c50542f65ed5eae0e7756a6a0
+ks_build=2026121326
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121326.zip
+ks_sha256=22d3aeb38391997b2b5d696dd2ceb33d96454716a34ccf4a2e4295ff31005c2e
+ks_exe_sha256=e6e4076eb1aa4b7207d8365f9f37554dd2d34295d861045a501b7345f08a28a5
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121325: Auto Minimize only touches a client that is IN the world, and never minimizes the game window you are using -- while the mouse is inside it, until you move the mouse out or leave it still inside for 5 minutes. Disconnect counting now ignores a brief login flicker (in the world under 20s), so a page that never really gets in is no longer counted as 3 drops. Auto Switch Users is hidden from Settings for now.
+note=2026121326: much less log spam and CPU -- the per-tick hunt trace (advhunt.log), the monster-attacker log and the noisiest per-action lines (loot jump/pick, out of reach, xp cast) are OFF by default and no longer build a string every tick. Turn them back on in Settings > Detailed diagnostic logs only to diagnose a problem. session.log, advhunt.log and monster_attackers.log stay small. Also carries 1325 (Auto Minimize, DC login-flicker fix, hidden switch card).
