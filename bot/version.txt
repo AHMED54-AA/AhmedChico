@@ -1,7 +1,7 @@
-ks_build=2026121330
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121330.zip
-ks_sha256=24982362b88748c32d990e16e375173087b145290d818e64a5d9d01989f75158
-ks_exe_sha256=34dabb4508a37d5be9bf67de5d87ea547f0b5c7f9e73fc4c344f38f409abec12
+ks_build=2026121331
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121331.zip
+ks_sha256=754809fe85eafbea4a169ca20420e1be1809f913a8a7841df39185a9bf933123
+ks_exe_sha256=21e9f55032d823034ca8bf5ceb8fe2274733735c6ec520e7e41b55a84fab21ec
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121330: the "nothing has been SENT for N ms" line is now honest. LastSentAt is stamped fresh when the hero enters the world, so a relogin (or a page whose client had gone) no longer reports hours of false silence. This makes the standing-still diagnosis trustworthy before the real idle-stall is chased.
+note=2026121331: during a long network outage the bot no longer stacks a second window on an account that already has a live page. _recycle used to open a replacement page even when the old client refused to close, so over hours the windows piled up far past the account count. It now checks profile_running first, matching the retry driver -- one account, one page.
