@@ -1,7 +1,7 @@
-ks_build=2026121326
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121326.zip
-ks_sha256=22d3aeb38391997b2b5d696dd2ceb33d96454716a34ccf4a2e4295ff31005c2e
-ks_exe_sha256=e6e4076eb1aa4b7207d8365f9f37554dd2d34295d861045a501b7345f08a28a5
+ks_build=2026121327
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121327.zip
+ks_sha256=8b2d2ea9c4a6b40a0877f8ac3800c8f8b061585aee07ced6dc80aa70044d7a0e
+ks_exe_sha256=5dafef743311952043bad669f2a1cbf821a31811f9a085e73e4bfd9a805c1f91
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121326: much less log spam and CPU -- the per-tick hunt trace (advhunt.log), the monster-attacker log and the noisiest per-action lines (loot jump/pick, out of reach, xp cast) are OFF by default and no longer build a string every tick. Turn them back on in Settings > Detailed diagnostic logs only to diagnose a problem. session.log, advhunt.log and monster_attackers.log stay small. Also carries 1325 (Auto Minimize, DC login-flicker fix, hidden switch card).
+note=2026121327: a network drop no longer makes the bot open dozens of pages. When 3+ accounts fail to log in within 90s (a net/server outage), ALL relaunches and recycles are held for 120s and the open pages are left to log themselves back in when the connection returns; the first account to reach the world clears the hold. Before, every account timed out its 60s login at once and each booked a relaunch, so the whole backlog opened when the net came back.
