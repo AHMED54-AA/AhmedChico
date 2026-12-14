@@ -1,7 +1,7 @@
-ks_build=2026121303
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121303.zip
-ks_sha256=bd107bbc33c7d1f9de5f822e591d1733e958d08661420d79f7846e727ab1a354
-ks_exe_sha256=45f4cd40f43c152ab2a855c8084658610d62cfe599072d68dc6876446ef9e387
+ks_build=2026121304
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121304.zip
+ks_sha256=6ff4d2198c523859c6e9e551d4fb72c295c50211d63e6da8412eeed639586c2f
+ks_exe_sha256=1f881f8f2b3e3e3da87f95a5e081816ad1cbc8d08179fc5fe4a57328fd5bb76d
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121303: fixes the long UI freeze. A game-function call on a frozen client (during a disconnect) used to hold a lock for up to 5 seconds, and with several accounts open these waits stacked into a freeze of a minute that then dropped the other accounts. The wait is now capped and a frozen client is skipped for a moment instead of blocking every account.
+note=2026121304: lighter accounts panel. It now rebuilds and repaints only the rows that actually changed each tick instead of every account every second, cutting the memory churn that made the window heavy with many accounts open.
