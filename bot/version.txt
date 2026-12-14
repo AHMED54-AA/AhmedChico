@@ -1,7 +1,7 @@
-ks_build=2026121310
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121310.zip
-ks_sha256=37861f115b3ce0f0d1f62db1cebcb44656d121bda69f7b5fb67bcb2b7c57e27b
-ks_exe_sha256=ee9400773e0dd7c7c8aa2d1d629d2311b8216658ad17a8f95c893652d2cb9246
+ks_build=2026121311
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121311.zip
+ks_sha256=5f918eaa67f766da96d06d21111c247415cc6e7928318946e5eda90c47d832a3
+ks_exe_sha256=c264da2e7c823a76ae4caa30095d9b39836d0d2f8258061b5299d4f93fed2992
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121310: Auto Switch Users now says WHY it does not switch -- tscon can only move the screen to a Windows user that is LOGGED ON, so two or more must be signed in. The log lists who is logged on and tells you to log on another user or use "Run a user not logged on...".
+note=2026121311: Auto Switch Users now switches to OTHER Windows users properly -- tscon runs with the saved Windows /PASSWORD (as the old bot does), so the console can move to another user that is logged on or disconnected. Save each user password once via "Run a user not logged on" (tick Remember). Plain tscon without the password is access-denied for a different user, which is why it did not switch.
