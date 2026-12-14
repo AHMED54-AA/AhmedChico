@@ -1,7 +1,7 @@
-ks_build=2026121329
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121329.zip
-ks_sha256=f586e35dba762d5a491406721ba616d887572587714b35b38e3cd6bba9b53f9e
-ks_exe_sha256=9cd5de901d6ca45418ab4107c64e072a6ba6b93b36e0870bff9f38ea1c8d14ba
+ks_build=2026121330
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121330.zip
+ks_sha256=24982362b88748c32d990e16e375173087b145290d818e64a5d9d01989f75158
+ks_exe_sha256=34dabb4508a37d5be9bf67de5d87ea547f0b5c7f9e73fc4c344f38f409abec12
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121329: fixes the "Tidy fired 4294965918 time(s)" nonsense count -- the per-minute counter underflowed when the client reset its Tidy index (a recycle/hook re-install); it now re-baselines instead. Cosmetic log fix. Carries 1327 (net-outage relaunch hold) and 1328 (one account = one page).
+note=2026121330: the "nothing has been SENT for N ms" line is now honest. LastSentAt is stamped fresh when the hero enters the world, so a relogin (or a page whose client had gone) no longer reports hours of false silence. This makes the standing-still diagnosis trustworthy before the real idle-stall is chased.
