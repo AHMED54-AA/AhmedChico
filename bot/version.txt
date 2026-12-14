@@ -1,7 +1,7 @@
-ks_build=2026121305
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121305.zip
-ks_sha256=b15551c56c31ca4aeaa3dc89b838c1277c10a28641798d19d67d7544a90b4e84
-ks_exe_sha256=f51fa05a2400de09ae5a5a07c5d2017c4c66dcde98453d74c83a8ce4ded10bab
+ks_build=2026121306
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121306.zip
+ks_sha256=7749bb6f371eda7f73d7e6101689fccc62e48a6d92c0a0d594d9825ad6cf95c7
+ks_exe_sha256=616fe3b8fcfda609d03cddeaf0cd47f75cfdccc8638f4c4b49a82a0442de8d69
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121305: new Auto Switch Users. Right-click a profile or header -> Auto Switch Users -> Turn ON and pick an interval; it rotates the screen (console) across the logged-on Windows users on a timer, the same way the old bot did (tscon). Off by default, nothing changes until you turn it on.
+note=2026121306: Auto Switch Users can now run a Windows user who is NOT logged on. Right-click -> Auto Switch Users -> "Run a Windows user not logged on..."; enter that user and its Windows password and the game starts under that user on the current screen (isolated as that user). Needs the bot run as Administrator; the password is stored encrypted on this machine, never shown or logged.
