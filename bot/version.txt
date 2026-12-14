@@ -1,7 +1,7 @@
-ks_build=2026121333
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121333.zip
-ks_sha256=b8012283314d3cf66eabea6490951ae757856bf5b1ba0e574734d8474432ddfc
-ks_exe_sha256=691a4418331955e786cfb68dab4f90af86c95b7f59a6856bfb6f7beb917a3ab1
+ks_build=2026121334
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121334.zip
+ks_sha256=4615b1d1b1d7304d5e555dade008f5913aa156d9acb6f92c3a282bfe361de330
+ks_exe_sha256=c902f7bc250103cae438c68de3df11be8e0f65b41d20e871cf82c5235210df59
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121333: pages no longer pile up past the account count during a long network outage. A page the bot opened that never binds to an account (the client cannot load its server list, so it sits on the login screen and no account claims it) is now closed after 240s unbound, instead of leaving an "opened by this program" window open forever. The account stays booked and gets a fresh page from the retry driver. Fixes the extra pages / pages that never start login.
+note=2026121334: HARD CEILING on open pages = the account count. On a net drop the bot could open 17, sometimes 70 pages for the same 14 accounts. Auto/recovery launches are now capped so the live windows can never outnumber the accounts in play (bound + queued + booked for retry); a manual launch you ask for is untouched. With the 1333 reaper freeing a slot when a page never binds, recovery proceeds one page per account. UPDATE needed for both to take effect.
