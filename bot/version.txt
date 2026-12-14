@@ -1,7 +1,7 @@
-ks_build=2026121314
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121314.zip
-ks_sha256=d118f0f9026576d4be9624de3d124e797dcf1fe40fbb5ce1e4c9d901bb554dc2
-ks_exe_sha256=6bb84b5a0af7af4c24fbd4758a2dba4e9501e3057e2ebd566266fb19d1f7e766
+ks_build=2026121315
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121315.zip
+ks_sha256=f46a1ce7d8b35f08ee5d7efe171f9299fd44afac9a3d30767dbbc010ac0c6eab
+ks_exe_sha256=c315d993bb17102077ad1b2420e5e01dc9c3c4741de5f21d06d41f001fb8025e
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121314: "Each user runs only its own accounts" (Auto Switch Users). When on, a copy of the bot only resumes/starts the accounts whose Run-on Windows user is the one it is running under, so each Windows user manages just its own accounts. Assign the Windows user per account with "Run on Windows user".
+note=2026121315: the Settings page now lists every Windows user on the PC by itself (NetUserEnum) under Auto Switch Users -- tick which ones join the cycle and press "Set password" to store each one. No more typing usernames by hand. A user still needs a correct Windows password saved; LogonUser error 1327 means wrong password or the account cannot log on locally (blank-password policy / disabled), the same as the old bot.
