@@ -1,7 +1,7 @@
-ks_build=2026121316
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121316.zip
-ks_sha256=d5d7be60d4c59c3cdd58d7328a0ff9639b7b9199b450db1a9ad85e8d7d46774a
-ks_exe_sha256=d52d85418c98aa36f979ab21f8b701726f8fc207ba786c21b0becfd0af0ab937
+ks_build=2026121317
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121317.zip
+ks_sha256=d056b7cdc08afeec2ceb9d893653637ac3ec7a9ca60266537ed17465b9331f19
+ks_exe_sha256=131d554a2c155d5010d2edd81888fd537d90b4c3ad1d080df4d5f63eef0b4445
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121316: Settings cards now wrap their controls onto more rows and grow taller instead of being cut off on the right, so on a small screen / low resolution nothing is hidden -- the page scrolls to reach it.
+note=2026121317: Auto Switch Users now follows the old bots exact algorithm -- it waits until all of this users accounts are logged in, then signs in the next Windows user that is enabled (has a saved password), not Guest and not currently logged on, and hands it the screen. Only one other enabled user with a saved password is needed; no manual cycle list required (the list only narrows it if you set one).
