@@ -1,7 +1,7 @@
-ks_build=2026121321
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121321.zip
-ks_sha256=e3ed5ea07cfb1dae7a3d9ceb23d7278382b21210f339970ae9dc65582378b5c1
-ks_exe_sha256=e0cc50208327640cbf84505b357ccaf631dbba5f938a69a55cc426f1e84be148
+ks_build=2026121322
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121322.zip
+ks_sha256=4db8e7024048607c939156510f1b2c9996862f64db95230a18e7982af7ce0974
+ks_exe_sha256=b476711c29c092ecaba6d3772951793a46a0f4e0c60be784f18d09c8863ee67e
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121321: fixes the Auto Switch Users "tsdiscon failed: cannot find the file" error. The 32-bit bot was looking in SysWOW64, where tsdiscon/tscon do not exist; it now resolves them via Sysnative (the real System32). Registry autologon was already being set correctly; this makes the actual screen switch fire.
+note=2026121322: "Save && load use [WinUserName]" now gives each Windows user its OWN account set automatically -- ProfilesDir\Users\<name> -- like the old bot, so you no longer tag each account by hand. Turn it on, restart, and manage accounts while logged in as each user. Takes effect after a restart.
