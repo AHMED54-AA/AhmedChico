@@ -1,7 +1,7 @@
-ks_build=2026121290
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121290.zip
-ks_sha256=121c27913e6214c3c4e37df37f104139707d462fb6304f0534e0e325c7efdb48
-ks_exe_sha256=e9250f01d2ed6f08e8e729291bc574eb185a6050d182b8e77ca85e178c87e9ba
+ks_build=2026121296
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121296.zip
+ks_sha256=eaf6cbed9d3b8b8e99143ef6b33c6ba2a62e3fa34485a0f4aca6c67aec91db59
+ks_exe_sha256=ab8ac1b82b8ddf7355d16887021152406bd91bf5ca541a607ecd7547b20f65d5
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121290: new on the Combat page: Remove Away (replaces Let Away go), High Performance, Low Graphic Effect, Saddle. Adv Hunt now keeps Remove Player && Monster on while it hunts.
+note=2026121296: Combat page keeps Remove Away, High Performance, Low Graphic Effect and Saddle. Wrong Password now retries on two fresh pages before it holds the account, and a locked account keeps its state across restarts. The Show current map window shows Break Deity on/off, the count of each break potion, a Password box beside the account, and -- while offline -- the last online values.
