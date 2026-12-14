@@ -1,7 +1,7 @@
-ks_build=2026121312
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121312.zip
-ks_sha256=401fbe7100de250ceadb1e1ad6314a5a66ecdfda4d2cda3fedc728b93d5bc437
-ks_exe_sha256=d69ae3d2e91f411b9058a11469c415837a166a987c549722a7d3ad0eb0f8f512
+ks_build=2026121313
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121313.zip
+ks_sha256=5aa20d6579931d19f31cd1c1199e675fa1bc69ac6681491f900d2adb3ca7bc5d
+ks_exe_sha256=e2421f800303610f22e48032c40ef3de9da7a1d3bb38e74a2c76327731efc6ef
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121312: internal cleanup of the Auto Switch Users code. No behaviour change from 2026121311.
+note=2026121313: Auto Switch Users now works the way the old bot does -- each Windows user runs its own copy and the switcher brings the next user up by itself. "Start with Windows" registers the bot to auto-start for whoever logs on. The rotation signs the next saved user in automatically and hands them the screen; only the copy currently on screen drives the rotation, so sessions do not collide. Save each user password once ("Run a user not logged on", tick Remember) and run the bot as Administrator.
