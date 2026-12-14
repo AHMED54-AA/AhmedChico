@@ -1,7 +1,7 @@
-ks_build=2026121332
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121332.zip
-ks_sha256=e28164685d303b4d6b71f2bc4fb13df3681bb4fe8103a33b1cf71e3d64c0e644
-ks_exe_sha256=f251c9585d3519c8d6bfecd8eaaf9735460495585a977d2f2cfa62a954a96856
+ks_build=2026121333
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121333.zip
+ks_sha256=b8012283314d3cf66eabea6490951ae757856bf5b1ba0e574734d8474432ddfc
+ks_exe_sha256=691a4418331955e786cfb68dab4f90af86c95b7f59a6856bfb6f7beb917a3ab1
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121332: Auto Minimize now has a minutes box next to it. The window you are using (foreground) is left alone until the mouse has been idle for that many minutes, even when the pointer is not over it; every other client window minimizes right away. Default 3 minutes.
+note=2026121333: pages no longer pile up past the account count during a long network outage. A page the bot opened that never binds to an account (the client cannot load its server list, so it sits on the login screen and no account claims it) is now closed after 240s unbound, instead of leaving an "opened by this program" window open forever. The account stays booked and gets a fresh page from the retry driver. Fixes the extra pages / pages that never start login.
