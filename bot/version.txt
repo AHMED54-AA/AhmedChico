@@ -1,7 +1,7 @@
-ks_build=2026121328
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121328.zip
-ks_sha256=050e2f7e21081fa32cae139d7d50c5aceec5c27ee88d563c314f27f9d0996c08
-ks_exe_sha256=f0949f097f45e9284d0a9011a95a08b857ef75170c44789dc278f9b86960136d
+ks_build=2026121329
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121329.zip
+ks_sha256=f586e35dba762d5a491406721ba616d887572587714b35b38e3cd6bba9b53f9e
+ks_exe_sha256=9cd5de901d6ca45418ab4107c64e072a6ba6b93b36e0870bff9f38ea1c8d14ba
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121328: fixes the bot ending up with MORE game windows than accounts. When an account is assigned to a page, any other live page already bound to that same account is now closed, so one account keeps one page (the user log had 135 assigns vs 119 closes = ~16 duplicate pages, 50 windows for 39 accounts). Together with 1327 (hold relaunches during a net outage), a network drop no longer leaves a pile of extra pages.
+note=2026121329: fixes the "Tidy fired 4294965918 time(s)" nonsense count -- the per-minute counter underflowed when the client reset its Tidy index (a recycle/hook re-install); it now re-baselines instead. Cosmetic log fix. Carries 1327 (net-outage relaunch hold) and 1328 (one account = one page).
