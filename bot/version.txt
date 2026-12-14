@@ -1,7 +1,7 @@
-ks_build=2026121334
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121334.zip
-ks_sha256=4615b1d1b1d7304d5e555dade008f5913aa156d9acb6f92c3a282bfe361de330
-ks_exe_sha256=c902f7bc250103cae438c68de3df11be8e0f65b41d20e871cf82c5235210df59
+ks_build=2026121335
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121335.zip
+ks_sha256=85e0b2b1d18af41ccfa1c80278a3762ac0148eac656f25ab7e37fb4a5278ef1e
+ks_exe_sha256=f9c8a4c5ae987995c4b0a791a4595e54f49e559925721842d76e84a92ab3f463
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121334: HARD CEILING on open pages = the account count. On a net drop the bot could open 17, sometimes 70 pages for the same 14 accounts. Auto/recovery launches are now capped so the live windows can never outnumber the accounts in play (bound + queued + booked for retry); a manual launch you ask for is untouched. With the 1333 reaper freeing a slot when a page never binds, recovery proceeds one page per account. UPDATE needed for both to take effect.
+note=2026121335: Settings now has a "Close unattached pages" card -- a toggle (default ON) plus a minutes box (default 4). A page the bot opened that never binds to an account is closed after that many minutes, exposing the 1333 reaper as a user option. Turn it off or raise the wait if you want pages left open longer.
