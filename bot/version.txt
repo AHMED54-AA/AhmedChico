@@ -1,7 +1,7 @@
-ks_build=2026121308
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121308.zip
-ks_sha256=c063a2c240c3fc478a5d882b223cd728ec6e87abf54e4f2973591f06d343d086
-ks_exe_sha256=361622839fd83fe2a62d67ccd25adf95051a23f472afa0a6d3d7671b3af1015c
+ks_build=2026121309
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121309.zip
+ks_sha256=ec7d7145bb2d3c8bb094a3478e208e334442b782db787fc2ffc845972cb7e432
+ks_exe_sha256=61522db7b0cb1e0024943f5ef9ae7d5febffb84a6abaf089142d30a7983f0f7f
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121308: Auto Switch Users list-cycle + save-before-switch. Right-click -> Auto Switch Users: "Cycle only these users" picks which Windows users to rotate and in what order (none ticked = all logged-on); "Save state before switching" saves the current accounts before the screen moves.
+note=2026121309: Auto Switch Users now has a card in the Settings page (gear icon) too -- ON + interval, Save state before switching, Cycle-only list, and Run a user not logged on -- not only the right-click menu.
