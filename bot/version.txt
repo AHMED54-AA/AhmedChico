@@ -1,7 +1,7 @@
-ks_build=2026121319
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121319.zip
-ks_sha256=29ace6243ef4286ae1ed0450728a644d3db69b617826211c5b83eb0399dd7489
-ks_exe_sha256=54c24ab3f1e0b9fd6345462528427867d40d447282dea755587af97986977a88
+ks_build=2026121320
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121320.zip
+ks_sha256=6cf83f54bc2a2f562687cb3671968ce2d5c759f680eb53a3a5a7f4352d46da97
+ks_exe_sha256=3f3e961be9af42bb3771e0217d4b103927ec205b80a45e759c21272ba443f06a
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121319: Auto Switch Users now shows a Windows-users grid like the old bot (Username, Session, ID, State, LoggedOn, Password, Enabled with a maroon row when off, LastLogon) with Set password, Log in now, Enable/Disable and Refresh buttons. Pick a row and act on it.
+note=2026121320: Auto Minimize (from the old bot) added to Settings -- keeps every running client window minimized without stealing focus.
