@@ -1,7 +1,7 @@
-ks_build=2026121335
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121335.zip
-ks_sha256=85e0b2b1d18af41ccfa1c80278a3762ac0148eac656f25ab7e37fb4a5278ef1e
-ks_exe_sha256=f9c8a4c5ae987995c4b0a791a4595e54f49e559925721842d76e84a92ab3f463
+ks_build=2026121336
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121336.zip
+ks_sha256=9ec20ead6a2ef173c2ee76ba844f0c7fa3a87055ad6bb77e43c59adb93ab6137
+ks_exe_sha256=52f258663e505c741823f7943790296640cf0ea91f815e0df6cac060b12341c2
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121335: Settings now has a "Close unattached pages" card -- a toggle (default ON) plus a minutes box (default 4). A page the bot opened that never binds to an account is closed after that many minutes, exposing the 1333 reaper as a user option. Turn it off or raise the wait if you want pages left open longer.
+note=2026121336: Close unattached pages now matches the old bot CloseAnotherProc -- it closes ANY Conquer page not bound to an account (not only ones this program opened), merged with the wait: a page stays open until it has been unattached for the set minutes, then closes. Toggle + minutes in Settings as before.
