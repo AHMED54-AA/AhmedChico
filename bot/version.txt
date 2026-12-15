@@ -1,7 +1,7 @@
-ks_build=2026121349
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121349.zip
-ks_sha256=f870cca002ff2160551b27bc37e18e17c3e47fe9d32fb8d66143ed93dbc5454f
-ks_exe_sha256=8342cd440d687f187ce98a7068b0c69f9aa944889c29d4c9f1c76d7a294d49f0
+ks_build=2026121350
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121350.zip
+ks_sha256=5a6aec6aa36a416558a239e2c4c125c18850d289476ed2692a827f1f34b0cbfa
+ks_exe_sha256=170d07936622111ea395b6094b18b3042080aa89f1806d9d4d72740b626d59d1
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121349: Jump distance (random) is now 9-15 tiles and only on route hops; a jump onto a monster is never shortened. Fixed its DC cause: after a shortened jump the swing claimed the tile asked for, not the tile really sent. Swings now go out from the tile sent, only if the monster is in reach of it.
+note=2026121350: Auto Repair never gives up on a piece it took off. Before, after 15 failed tries it dropped the piece AND wiped it from the remembered gear, so it never came back even after a restart. Now it stays on the list and is tried again every 5 min, and the remembered gear never shrinks. A piece whose id does not read is no longer taken off.
