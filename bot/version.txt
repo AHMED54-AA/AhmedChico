@@ -1,7 +1,7 @@
-ks_build=2026121352
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121352.zip
-ks_sha256=a582800c681eedec9c9fd232845930f628277d0f81a394a41f752eb91ce24721
-ks_exe_sha256=cb52044b37888c0fd6d30d4e3d07c5b017934499104c988f000e8211c895dcd8
+ks_build=2026121353
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121353.zip
+ks_sha256=5934a4e08cd284a1562693b5cc0f40780ccfcdb4d3f32491d476b148902c48a6
+ks_exe_sha256=e431949b91b140dc03ea16b26b4776183ed0595f93a1bc455cfbf4774dc59c3b
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121352: Auto Repair never takes gear off a dead hero (the game refuses to put it back on until the hero stands). It waits 30 s and tries again; a death mid-pass stops the pass. Re-equip retries are not counted while dead.
+note=2026121353: leveling DC loop fixed. A jump the server left unanswered was sent again from the same tile every few seconds, and the repeat is what the server cuts for (20 of the leveling drops). A refused jump is now remembered for 60 s; the next jump to the same place goes 5 tiles shorter instead.
