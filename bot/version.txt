@@ -1,7 +1,7 @@
-ks_build=2026121344
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121344.zip
-ks_sha256=a0815c25d1c421918c37f2385d711ddf6691217066062cebec99868a6a4d6a9e
-ks_exe_sha256=c11dae3c0513df7c6c541dbdc77ba6d24ca2754e2250af8d4c26062eb28658ab
+ks_build=2026121345
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121345.zip
+ks_sha256=95079def2d0954308ffde94249b0bfeb2b0952e5b3958f05fb8d85f55422cd85
+ks_exe_sha256=243af7d99f707098b5bc9a0871e26d2d9c132cfd8c36168a0186238090977171
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121344: Ctrl+X pauses Low Graphic Effect on the game window in front (only if the box is ticked); press again to turn it back on, and it turns on by itself after 5 minutes paused. The box stays ticked. The Black Screen X key now ignores Ctrl+X so the two do not fire together.
+note=2026121345: the X key now toggles Black Screen AND Low Graphic Effect together on the game window in front, each only if its box is ticked (Ctrl+X from 1344 is gone). Low Graphic Effect left off by X turns back on by itself after 5 minutes; its box stays ticked.
