@@ -1,7 +1,7 @@
-ks_build=2026121354
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121354.zip
-ks_sha256=b4d7ffbf6a573708cfe8fda6fe15d38926aa541d119cb3fc5a22b1667ee8d777
-ks_exe_sha256=07be81e63f1ce54163fedebe37bdf0138f543168696891c7e31c802e907bc204
+ks_build=2026121355
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121355.zip
+ks_sha256=c0fbc516c94881bff71a127954221e37b8bac5fdff1c00332da2a897f29ae358
+ks_exe_sha256=e5d8a2525651cd8c7f9475d0e999d7bdeea8abe462d629c5e1ae53d41ee70708
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121354: leveling stuck on map 1001 fixed. To leave 1001 the hero must step onto the hub tile 312,651; the leveler stopped 5 tiles short (312,646) and stood there for good ("teleport 102 does nothing"). It now walks onto the exact tile, as the original does.
+note=2026121355: Saddle now says what it patched (both addresses) and warns once a minute when the game Auto Hunt is off: Saddle changes only the game Auto Hunt, not Adv Hunt.
