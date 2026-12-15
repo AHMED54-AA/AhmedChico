@@ -1,7 +1,7 @@
-ks_build=2026121342
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121342.zip
-ks_sha256=29bd1a1b2d57767c05361684f3a09c7418941e9d832240535881efa2bb25a9f9
-ks_exe_sha256=a5b147a5451509b634bcacfe3f14da28ad4a9cfd8356f2f9bf52b92ee013516b
+ks_build=2026121343
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121343.zip
+ks_sha256=9b50fbd9363192363c2f72fcf308f70bb926365fc4f285b5cce8988b029d4863
+ks_exe_sha256=53df1d53809e6824256b9981f054617d3d7e7a07bc1d74d04575a5d9c07e32eb
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121342: the Update button works again. Pressing Update closed the card at once (as if Later was pressed) and left the program running hidden, so nothing installed; a manual restart then installed over files still in use. Fixed, and a new start no longer installs while another KingSlayer runs. Also: an account run on another Windows user can no longer get a second page while its first is still opening. Install this one by hand once.
+note=2026121343: Auto Minimize keeps a page you opened. Each page now has its own clock: a page you use (mouse or keyboard) is minimized only after the set minutes without being used, even if you switch to another window meanwhile. Before, it was minimized within 5 s once it lost focus, and typing did not count. The minutes boxes (Auto Minimize, Close unattached pages) now apply and save as you type, not only after Enter.
