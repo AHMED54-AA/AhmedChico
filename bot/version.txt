@@ -1,7 +1,7 @@
-ks_build=2026121346
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121346.zip
-ks_sha256=1fb4651ffde5e71f7cf8cbcdd647e5a0f66cf0de5682a09f2ec83e921e8a943e
-ks_exe_sha256=bd398ed2fb8a1050131699035da98ab97099e2f2801c7ff2577478e34019efe0
+ks_build=2026121347
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121347.zip
+ks_sha256=a43aa4886eadbb8e6621f361de717b0215136bba4e627e19a3fd36cb1dbfec52
+ks_exe_sha256=436d8aaea039f06486d22b491dcda53c5b618af8b3c24539c3c84e391b759fe5
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121346: an account whose hunting map is 12224 no longer sends a teleport (bulletin 409) every 1.5 s while it is already on 12224 -- that spam was in a DC trace. Adv Hunt now writes why its tick is idle (not running / not in world / dead / held by items) into advhunt.log once a minute.
+note=2026121347: Adv Hunt stall watchdog. If Adv Hunt is on, the hero is in the world and alive, and for 90 s there is no hunt decision and nothing sent, it writes the reason (tick blocked and by whom, or which gate held it) and unsticks the engine (running on, stale walk-back and path cleared, hero re-read). Also keeps the 1346 fix for the bulletin-409 teleport spam on map 12224.
