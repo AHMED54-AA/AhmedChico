@@ -1,7 +1,7 @@
-ks_build=2026121338
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121338.zip
-ks_sha256=927e6f2c2d9f177b368335813711e3bd63b3a318a82ffcf37ce92d4f998f4871
-ks_exe_sha256=44c9f67ab5dfd98eb7ad7aa52876c4825a4666548f0a547b89b291ffcffd50a6
+ks_build=2026121339
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121339.zip
+ks_sha256=eb2f5b098f8964f2af3d5e69304a664a805498881291ad73eee00a241bc4a95b
+ks_exe_sha256=ac0b136390e7cdac0c84142abe9cf24c3e5c7647587ee14c7e66cc13f5012aec
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121338: the profile list got a cleaner, lighter dark look. The round avatar letters, the folder icon on headers, the tree lines on grouped accounts and the double header bars are gone; account names are plain text, group headers are bold with a thin separator, and the status column is a flat tag (a colour swatch + text) instead of a rounded pill. Less to paint, easier to read.
+note=2026121339: URGENT fix. The 1334 page ceiling blocked recovery: when a dead page was closed to reopen it, the account was counted as neither open nor pending, so the reopen was refused -- a full server outage then closed every page and none came back. The blanket ceiling is removed; over-opening is held by the per-account guards and the Close unattached pages reaper. Update now.
