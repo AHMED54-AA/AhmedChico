@@ -1,7 +1,7 @@
-ks_build=2026121348
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121348.zip
-ks_sha256=8f8fe2d90830bb94d437a2e918d65301fdbe5e871b25bf8a21bd217ad22cf58e
-ks_exe_sha256=fdb0e5edb56d77c78a2e93b6dfddbcd09a18a3ad82a536d79c4ed917e0da62cd
+ks_build=2026121349
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121349.zip
+ks_sha256=f870cca002ff2160551b27bc37e18e17c3e47fe9d32fb8d66143ed93dbc5454f
+ks_exe_sha256=8342cd440d687f187ce98a7068b0c69f9aa944889c29d4c9f1c76d7a294d49f0
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121348: DC fix. 6 of the 15-Dec drops ended with the server saying STR_INVALID_MSG right after a jump longer than 15 tiles (d51, d34) or one measured from a tile the server had already moved the hero off (real d19-d37). Every engine jump is now capped to 15 at the packet, from the hero and from the last unanswered jump tile. Keeps 1346/1347 fixes.
+note=2026121349: Jump distance (random) is now 9-15 tiles and only on route hops; a jump onto a monster is never shortened. Fixed its DC cause: after a shortened jump the swing claimed the tile asked for, not the tile really sent. Swings now go out from the tile sent, only if the monster is in reach of it.
