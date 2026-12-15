@@ -1,7 +1,7 @@
-ks_build=2026121341
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121341.zip
-ks_sha256=069164a8fd241a93190c310c9a6fd4a806cb5ef8584ff82c8b9e91d8c846a8ad
-ks_exe_sha256=52a74f6ff935ee3e235b6d23b156a3a72d304d2df49b6d63babb4c46d54cb59a
+ks_build=2026121342
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121342.zip
+ks_sha256=29bd1a1b2d57767c05361684f3a09c7418941e9d832240535881efa2bb25a9f9
+ks_exe_sha256=a5b147a5451509b634bcacfe3f14da28ad4a9cfd8356f2f9bf52b92ee013516b
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121341: correction to 1340. The relaunch step now counts only the unbound pages an account can actually take (not your own pages opened before, not spare pages, not pages of another Windows user), the same rule the binding uses. 1340 counted those too, which could make an account wait 5-10 minutes for its page.
+note=2026121342: the Update button works again. Pressing Update closed the card at once (as if Later was pressed) and left the program running hidden, so nothing installed; a manual restart then installed over files still in use. Fixed, and a new start no longer installs while another KingSlayer runs. Also: an account run on another Windows user can no longer get a second page while its first is still opening. Install this one by hand once.
