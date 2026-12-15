@@ -1,3 +1,4 @@
+note=2026121357: Auto Repair waits when the bag is full (a piece needs a free slot to come off) and says why a piece was skipped. Includes 1356: leveler jumps never land on a wall.
 note=2026121356: new accounts dropped in Twin City on the way to the Merchant: a 16-tile route hop was cut to 15 onto a wall tile. Leveler route stops are now at most 15 apart, and a shortened jump always lands on ground. Header Start/Stop no longer runs twice per click.
 note=2026121355: Saddle now says what it patched (both addresses) and warns once a minute when the game Auto Hunt is off: Saddle changes only the game Auto Hunt, not Adv Hunt.
 note=2026121354: leveling stuck on map 1001 fixed. To leave 1001 the hero must step onto the hub tile 312,651; the leveler stopped 5 tiles short (312,646) and stood there for good ("teleport 102 does nothing"). It now walks onto the exact tile, as the original does.
