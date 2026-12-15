@@ -1,7 +1,7 @@
-ks_build=2026121347
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121347.zip
-ks_sha256=a43aa4886eadbb8e6621f361de717b0215136bba4e627e19a3fd36cb1dbfec52
-ks_exe_sha256=436d8aaea039f06486d22b491dcda53c5b618af8b3c24539c3c84e391b759fe5
+ks_build=2026121348
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121348.zip
+ks_sha256=8f8fe2d90830bb94d437a2e918d65301fdbe5e871b25bf8a21bd217ad22cf58e
+ks_exe_sha256=fdb0e5edb56d77c78a2e93b6dfddbcd09a18a3ad82a536d79c4ed917e0da62cd
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121347: Adv Hunt stall watchdog. If Adv Hunt is on, the hero is in the world and alive, and for 90 s there is no hunt decision and nothing sent, it writes the reason (tick blocked and by whom, or which gate held it) and unsticks the engine (running on, stale walk-back and path cleared, hero re-read). Also keeps the 1346 fix for the bulletin-409 teleport spam on map 12224.
+note=2026121348: DC fix. 6 of the 15-Dec drops ended with the server saying STR_INVALID_MSG right after a jump longer than 15 tiles (d51, d34) or one measured from a tile the server had already moved the hero off (real d19-d37). Every engine jump is now capped to 15 at the packet, from the hero and from the last unanswered jump tile. Keeps 1346/1347 fixes.
