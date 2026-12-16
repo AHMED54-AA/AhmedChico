@@ -1,7 +1,7 @@
-ks_build=2026121366
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121366.zip
-ks_sha256=f2001cc476bcef8c391b87414716fd2a933be7437573fc57e4583dc9dc7e3665
-ks_exe_sha256=4024ee15f196a9b5942da0a3d754426e0173e5ab132d2022ab48f6771432f1da
+ks_build=2026121367
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121367.zip
+ks_sha256=5b76098700fbefe131d8ab39f00ac4d6dfdd48ab34a8b7e567d3893aedee88a5
+ks_exe_sha256=613d11cc9a21fe0dfb929079e4a8d97c37c7943d41c4f60c13bee2f36c280a9a
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121366: leveling no longer loops in and out of map 1001: a leg point that is a wall is moved to the nearest ground once the hero arrives.
+note=2026121367: less CPU and fewer freezes while pages open: the login-dialog search no longer repeats every few seconds, never runs in the world, reuses one buffer and never holds a page lock.
