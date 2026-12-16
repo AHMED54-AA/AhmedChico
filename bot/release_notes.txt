@@ -1,3 +1,4 @@
+note=2026121359: leveler walks ONTO the asked tile like the original (it stopped up to 16 tiles short); new accounts no longer stand at the Merchant talking from 9 tiles away.
 note=2026121358: Saddle now holds the hero still: Hunt Coordinator and AFK Unstick stand down while Saddle is on, and come back when it is off. Includes 1357 (repair waits on a full bag) and 1356 (no jump onto a wall).
 note=2026121357: Auto Repair waits when the bag is full (a piece needs a free slot to come off) and says why a piece was skipped. Includes 1356: leveler jumps never land on a wall.
 note=2026121356: new accounts dropped in Twin City on the way to the Merchant: a 16-tile route hop was cut to 15 onto a wall tile. Leveler route stops are now at most 15 apart, and a shortened jump always lands on ground. Header Start/Stop no longer runs twice per click.

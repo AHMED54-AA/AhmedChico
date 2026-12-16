@@ -1,7 +1,7 @@
-ks_build=2026121358
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121358.zip
-ks_sha256=1c1d96458dfd3c7c70de88101d203f0239e83ccac274f205025495a8dbd72412
-ks_exe_sha256=6e197e4f2ec64970b515308cc549b7c7bb3ee382f79ffed95a87e5878f7b749f
+ks_build=2026121359
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121359.zip
+ks_sha256=39ccff5f818f3010cbb78d98a91d4c4c98d673d2f65a3f696cfaa9c2956a0053
+ks_exe_sha256=a6ddceff47ba7db841fa4f9378e716f53c9374bb79199295a1e6c741c6df365b
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121358: Saddle now holds the hero still: Hunt Coordinator and AFK Unstick stand down while Saddle is on, and come back when it is off. Includes 1357 (repair waits on a full bag) and 1356 (no jump onto a wall).
+note=2026121359: leveler walks ONTO the asked tile like the original (it stopped up to 16 tiles short); new accounts no longer stand at the Merchant talking from 9 tiles away.
