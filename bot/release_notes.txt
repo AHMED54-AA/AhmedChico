@@ -1,3 +1,4 @@
+note=2026121374: Silver spin no longer tries to open the machine (it failed); open the machine window by hand, then Start.
 note=2026121373: Silver spin opens the machine first (click it, wait for the server to open it), then spins.
 note=2026121372: Silver spin checks the silver before every spin and stops under 20k, or if the silver cannot be read.
 note=2026121371: Silver spin packets moved into their own packet class (named fields, parsed result); bytes unchanged.
