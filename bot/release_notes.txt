@@ -1,3 +1,4 @@
+note=2026121369: Remove PopUpGUI also blocks windows the server forces open at login (LuaUIMgr_OpenWindow).
 note=2026121368: Remove PopUpGUI now works during login, hunting and leveling (it was held back exactly then).
 note=2026121367: less CPU and fewer freezes while pages open: the login-dialog search no longer repeats every few seconds, never runs in the world, reuses one buffer and never holds a page lock.
 note=2026121366: leveling no longer loops in and out of map 1001: a leg point that is a wall is moved to the nearest ground once the hero arrives.

@@ -1,7 +1,7 @@
-ks_build=2026121368
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121368.zip
-ks_sha256=42a402a593220c87db5a2f030c94dfbefe59d237c89a0c604a35408b7fec2007
-ks_exe_sha256=add2644e12a79b98348fdf140165f9d69f4d7cfad3557dba093e6a12a629d8bd
+ks_build=2026121369
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121369.zip
+ks_sha256=17099972adcebf04fe687ac10034102e2f60602b1534e29f01b2ff6296c8a392
+ks_exe_sha256=cfb0a9aeba7800631898fc0421d00b2c97f89410c4757cc62974900390c0103f
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121368: Remove PopUpGUI now works during login, hunting and leveling (it was held back exactly then).
+note=2026121369: Remove PopUpGUI also blocks windows the server forces open at login (LuaUIMgr_OpenWindow).
