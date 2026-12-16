@@ -1,3 +1,4 @@
+note=2026121373: Silver spin opens the machine first (click it, wait for the server to open it), then spins.
 note=2026121372: Silver spin checks the silver before every spin and stops under 20k, or if the silver cannot be read.
 note=2026121371: Silver spin packets moved into their own packet class (named fields, parsed result); bytes unchanged.
 note=2026121370: new Silver spin on the Items page: plays the 20k silver machine N times, one spin at a time, reads every result.

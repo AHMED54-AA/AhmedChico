@@ -1,7 +1,7 @@
-ks_build=2026121372
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121372.zip
-ks_sha256=935bfb03d4b65baecf42543a3919e82f8d14c20b545223c10d2f67f6696d7ed7
-ks_exe_sha256=16c9702fb33ee9aa1bb69047d7500f0d9f858d185c1ec4a1f17c983e359a3747
+ks_build=2026121373
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121373.zip
+ks_sha256=ba20db266eaf0e1ea22bdbbdda169e9dabf9854271d67d349b197ee6d42b8824
+ks_exe_sha256=3594f91992bcd590602dde2392b70f3cbce2e9aec0b32bc36bbc69175bac4472
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121372: Silver spin checks the silver before every spin and stops under 20k, or if the silver cannot be read.
+note=2026121373: Silver spin opens the machine first (click it, wait for the server to open it), then spins.
