@@ -1,3 +1,4 @@
+note=2026121366: leveling no longer loops in and out of map 1001: a leg point that is a wall is moved to the nearest ground once the hero arrives.
 note=2026121365: a restart no longer opens extra pages: pages the last run opened with no account are closed before the resume; closing a page and Speed no longer freeze the window.
 note=2026121364: less freezing: group save works in the background, page opening no longer re-reads the whole session file, old session entries are cleaned, a long freeze now logs where it was.
 note=2026121363: no jump ever lands on a wall: every jump is checked against the map, and an old saved route with a wall tile is planned again. Fixes the DCs on map 12224.

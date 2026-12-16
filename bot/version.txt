@@ -1,7 +1,7 @@
-ks_build=2026121365
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121365.zip
-ks_sha256=cb951ff696fb1ad2556f59e5e52733eace2b5c10735210392ff50250a7c2c261
-ks_exe_sha256=e64033106aed64cbc8b54a7eef581b40c098da3aafd982556bf53d0a2672b626
+ks_build=2026121366
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121366.zip
+ks_sha256=f2001cc476bcef8c391b87414716fd2a933be7437573fc57e4583dc9dc7e3665
+ks_exe_sha256=4024ee15f196a9b5942da0a3d754426e0173e5ab132d2022ab48f6771432f1da
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121365: a restart no longer opens extra pages: pages the last run opened with no account are closed before the resume; closing a page and Speed no longer freeze the window.
+note=2026121366: leveling no longer loops in and out of map 1001: a leg point that is a wall is moved to the nearest ground once the hero arrives.
