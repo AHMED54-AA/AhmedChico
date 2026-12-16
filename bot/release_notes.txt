@@ -1,3 +1,4 @@
+note=2026121376: Silver spin gets a stop-at-silver box: plays until the silver reaches (or falls to) that amount.
 note=2026121375: Silver spin opens the machine with its real packet and reads results from the same capture the Packets page uses.
 note=2026121374: Silver spin no longer tries to open the machine (it failed); open the machine window by hand, then Start.
 note=2026121373: Silver spin opens the machine first (click it, wait for the server to open it), then spins.
