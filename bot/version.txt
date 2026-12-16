@@ -1,7 +1,7 @@
-ks_build=2026121357
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121357.zip
-ks_sha256=502ccd459a269c84a54b4ba3ad5fc164bd89b5b3f01b6b377e7156edd2e0d449
-ks_exe_sha256=b8fa35ee7ca1e179082f356e98e30d44b6805aa0460377a90d0c850431c0655c
+ks_build=2026121358
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121358.zip
+ks_sha256=1c1d96458dfd3c7c70de88101d203f0239e83ccac274f205025495a8dbd72412
+ks_exe_sha256=6e197e4f2ec64970b515308cc549b7c7bb3ee382f79ffed95a87e5878f7b749f
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121357: Auto Repair waits when the bag is full (a piece needs a free slot to come off) and says why a piece was skipped. Includes 1356: leveler jumps never land on a wall.
+note=2026121358: Saddle now holds the hero still: Hunt Coordinator and AFK Unstick stand down while Saddle is on, and come back when it is off. Includes 1357 (repair waits on a full bag) and 1356 (no jump onto a wall).
