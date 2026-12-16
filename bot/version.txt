@@ -1,7 +1,7 @@
-ks_build=2026121360
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121360.zip
-ks_sha256=806d51f2a3baceae5272ab61275651f9c8fcfb70c59bb539bc29b3ed0e13058a
-ks_exe_sha256=601c432f06c0f39a6d774eade1b9cc84b8be1072667259c82f2b9138400243c7
+ks_build=2026121361
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121361.zip
+ks_sha256=fd3be6d571c0bb72d33e169eb34b87edc1aff3e8f4fa9225dde28b4ec8e7c8ba
+ks_exe_sha256=13235327121a7242aa364108bcbc64b9c632082178e9887791f1c5fe298d73b3
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121360: Hunt Coordinator comes back after Saddle is turned off. Includes 1359: leveler walks onto the asked tile.
+note=2026121361: new switch under Saddle: Return to hunt point after 60 s standing (the old bot ReturnFirstPoint). Includes 1359/1360 leveler and Saddle fixes.
