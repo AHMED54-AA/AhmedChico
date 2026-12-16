@@ -1,3 +1,4 @@
+note=2026121362: the update check reads GitHub directly (jsdelivr only as a fallback), so a new build shows at once. Includes 1361 Return to hunt point.
 note=2026121361: new switch under Saddle: Return to hunt point after 60 s standing (the old bot ReturnFirstPoint). Includes 1359/1360 leveler and Saddle fixes.
 note=2026121360: Hunt Coordinator comes back after Saddle is turned off. Includes 1359: leveler walks onto the asked tile.
 note=2026121359: leveler walks ONTO the asked tile like the original (it stopped up to 16 tiles short); new accounts no longer stand at the Merchant talking from 9 tiles away.
