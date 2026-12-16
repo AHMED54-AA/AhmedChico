@@ -1,3 +1,4 @@
+note=2026121364: less freezing: group save works in the background, page opening no longer re-reads the whole session file, old session entries are cleaned, a long freeze now logs where it was.
 note=2026121363: no jump ever lands on a wall: every jump is checked against the map, and an old saved route with a wall tile is planned again. Fixes the DCs on map 12224.
 note=2026121362: the update check reads GitHub directly (jsdelivr only as a fallback), so a new build shows at once. Includes 1361 Return to hunt point.
 note=2026121361: new switch under Saddle: Return to hunt point after 60 s standing (the old bot ReturnFirstPoint). Includes 1359/1360 leveler and Saddle fixes.

@@ -1,7 +1,7 @@
-ks_build=2026121363
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121363.zip
-ks_sha256=5ae3d2fa8f41519b87946b98687260c28fef36a2430757e6955ccf648b4b503b
-ks_exe_sha256=99952540e3a1336f81e5fef4d2923f0adcca1abe854c1edb643ba4a3cba5e9a7
+ks_build=2026121364
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121364.zip
+ks_sha256=12fd9903206ff9184fe28beb7228aa1aa27fbbe175f8d793fab5abdc27d5e726
+ks_exe_sha256=2497de55ef064af4e5a9db7534fabba1516d79b2dd4e6e9c66e46ba34d8ae7d9
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121363: no jump ever lands on a wall: every jump is checked against the map, and an old saved route with a wall tile is planned again. Fixes the DCs on map 12224.
+note=2026121364: less freezing: group save works in the background, page opening no longer re-reads the whole session file, old session entries are cleaned, a long freeze now logs where it was.
