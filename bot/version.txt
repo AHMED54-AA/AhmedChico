@@ -1,7 +1,7 @@
-ks_build=2026121370
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121370.zip
-ks_sha256=7bcdf69c3480db24dcb19816d957aa39d790c5d016799f627e541d509477289c
-ks_exe_sha256=c2de770d5541f068182177f4ed2ac771472674df83b7f9680e43e8ed20390684
+ks_build=2026121371
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121371.zip
+ks_sha256=c139d96e3246139793da6bbdd18bc567c905001b730836e0725fcdc1cf23a7a1
+ks_exe_sha256=91e2d19f9af3662355b9594032c5568798d300443bb863f6ea1dd16ef9de9065
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121370: new Silver spin on the Items page: plays the 20k silver machine N times, one spin at a time, reads every result.
+note=2026121371: Silver spin packets moved into their own packet class (named fields, parsed result); bytes unchanged.

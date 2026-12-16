@@ -1,3 +1,4 @@
+note=2026121371: Silver spin packets moved into their own packet class (named fields, parsed result); bytes unchanged.
 note=2026121370: new Silver spin on the Items page: plays the 20k silver machine N times, one spin at a time, reads every result.
 note=2026121369: Remove PopUpGUI also blocks windows the server forces open at login (LuaUIMgr_OpenWindow).
 note=2026121368: Remove PopUpGUI now works during login, hunting and leveling (it was held back exactly then).
