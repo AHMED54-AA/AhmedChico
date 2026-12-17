@@ -1,7 +1,7 @@
-ks_build=2026121378
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121378.zip
-ks_sha256=65efc1945251327186021ba69ad0b9875fdf4af72121b9c33990c93175b5b82e
-ks_exe_sha256=b82d762cc0c6e462fe58c5f42bff3042b6db0b16fb895ed31ad70e8defbb3c56
+ks_build=2026121379
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121379.zip
+ks_sha256=212eb3ac3a4c6c7799d34655e68fee9a49581dc88ebf00adec195c5f0aadc7ab
+ks_exe_sha256=e821b9f2df90292b24b743f1ea250ebc399b5ba1ce2b9177fbba46f6e5503ef0
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121378: Items page restyled; new Use at list: when the bag is full enough the bot stops the hunt, goes to your spot, uses those items and comes back.
+note=2026121379: Items Search box (blue row, where it is, delete or move); item lists wrap instead of running off the page.

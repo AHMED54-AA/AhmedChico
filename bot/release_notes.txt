@@ -1,3 +1,4 @@
+note=2026121379: Items Search box (blue row, where it is, delete or move); item lists wrap instead of running off the page.
 note=2026121378: Items page restyled; new Use at list: when the bag is full enough the bot stops the hunt, goes to your spot, uses those items and comes back.
 note=2026121377: the log now says when the game is slow to run, or never runs, a packet the bot sends.
 note=2026121376: Silver spin gets a stop-at-silver box: plays until the silver reaches (or falls to) that amount.
