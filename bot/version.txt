@@ -1,7 +1,7 @@
-ks_build=2026121381
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121381.zip
-ks_sha256=75f27a92d51fbdbfa0ac4c6c13a2fb49dc523904c749f4f5f0b6422c8ba55bdd
-ks_exe_sha256=9d680071b3e5126f1b7a7092d0e805f944719e6bcab697e5d57924278a3c29c2
+ks_build=2026121382
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121382.zip
+ks_sha256=aba63e342b8dc39d3cc2565d35fff02488d97ee56f03fe4b8adcc7a1182d2104
+ks_exe_sha256=9ed56f4487c334680b83d08bb723c28ad5ecdddabe05b6117c45326a0cd6ec6b
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121381: closed pages no longer leave their workers running (threads grew to 1751 in a long run and the bot died).
+note=2026121382: Use at counts only the chosen item types (Items >=) and walks far spots with Adv Hunt path travel.
