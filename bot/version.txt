@@ -1,7 +1,7 @@
-ks_build=2026121386
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121386.zip
-ks_sha256=9c1f5cc335196636cff1e3111b4633f376a83186c7356b3d115c48eb8e1cb8e2
-ks_exe_sha256=17f779941f1fa1343cc83109a95ec7557c0e7aee01de536fc5922df263379d0c
+ks_build=2026121387
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121387.zip
+ks_sha256=354ddcb89d9d5db3f6452d7a7900df61a1ac3f1d4c14cfc121adfbcb9d695cda
+ks_exe_sha256=e48fd61469e717feda6291ef4c98ef7db22c513febdf9c86b61960e97e07612e
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121386: Saddle keeps the hunt centre on its spot so the hero returns after each kill, like the old bot.
+note=2026121387: Saddle no longer holds the hunt centre on the start tile (it walked the hero back across the map).
