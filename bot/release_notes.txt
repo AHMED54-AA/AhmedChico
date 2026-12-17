@@ -1,3 +1,4 @@
+note=2026121392: Break Deity, Saddle centre and item packet clock now work as in the old bot.
 note=2026121391: Auto Revive sends the old bot revive flag (1, 2 on map 2057, 0 on map 10348).
 note=2026121390: Speed and the jump/walk packet clock now work exactly as in the old bot.
 note=2026121389: Close unattached pages now runs all the time, not only while an account waits in the queue.
