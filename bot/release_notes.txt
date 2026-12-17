@@ -1,3 +1,4 @@
+note=2026121385: queued accounts use only pages the bot opened (not hand-opened ones); Saddle starts Auto Hunt itself.
 note=2026121384: old bot One Hit Attack + Attack Delay added; warehouse opens with Optimize Game on.
 note=2026121384: Optimize Game no longer blocks the warehouse window (only the login pop-up 3891 is filtered).
 note=2026121383: Use at puts the drawn hero on its real tile after each trip (no Ctrl+V needed).
