@@ -1,3 +1,4 @@
+note=2026121383: Use at puts the drawn hero on its real tile after each trip (no Ctrl+V needed).
 note=2026121382: Use at counts only the chosen item types (Items >=) and walks far spots with Adv Hunt path travel.
 note=2026121381: closed pages no longer leave their workers running (threads grew to 1751 in a long run and the bot died).
 note=2026121380: Adv Hunt goes back to its hunting map when the account logs in on another map.

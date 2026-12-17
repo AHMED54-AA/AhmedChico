@@ -1,7 +1,7 @@
-ks_build=2026121382
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121382.zip
-ks_sha256=aba63e342b8dc39d3cc2565d35fff02488d97ee56f03fe4b8adcc7a1182d2104
-ks_exe_sha256=9ed56f4487c334680b83d08bb723c28ad5ecdddabe05b6117c45326a0cd6ec6b
+ks_build=2026121383
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121383.zip
+ks_sha256=b33a6e615951df55f464bbbdf9e2ba1e60fa57ff1176dbaa5d952aa3ceeb8d5a
+ks_exe_sha256=b31518cd081b59cfde247414dae33277689b00c553512cae9c478bfcbf67766d
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121382: Use at counts only the chosen item types (Items >=) and walks far spots with Adv Hunt path travel.
+note=2026121383: Use at puts the drawn hero on its real tile after each trip (no Ctrl+V needed).
