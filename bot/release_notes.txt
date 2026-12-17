@@ -1,3 +1,4 @@
+note=Speed exactly like the old bot: level 100+ or buff, slider 1-30 lower=faster, live slider, Adv Hunt no longer turns it off
 note=Fast Loot works like the old bot: jumps to the drop and picks it up at once.
 note=2026121393: Auto Hunt and the packet clock work as in the old bot; new stop-at-ping box next to Auto Hunt.
 note=2026121392: Break Deity, Saddle centre and item packet clock now work as in the old bot.
