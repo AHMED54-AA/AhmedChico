@@ -1,3 +1,4 @@
+note=Fast Loot now logs what it does every 30 s (calls, jumps, picks) so its speed can be measured
 note=Combat Speed is its own switch again, separate from the Adv Hunt page speed; Auto Hunt ping box in the offline editor
 note=Speed exactly like the old bot: level 100+ or buff, slider 1-30 lower=faster, live slider, Adv Hunt no longer turns it off
 note=Fast Loot works like the old bot: jumps to the drop and picks it up at once.
