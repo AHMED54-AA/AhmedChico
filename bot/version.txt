@@ -1,7 +1,7 @@
-ks_build=2026121395
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121395.zip
-ks_sha256=746d3ed3265537838ca59ad182b9c67dc947f84698248d78d390c0cc6851c03d
-ks_exe_sha256=7b637850649a1a38066209d2f32c072ab5a12329a74bc60f64ec866a0a8e2961
+ks_build=2026121396
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121396.zip
+ks_sha256=1974abc1c22063d84c709693e97151f066f7feb9a561366b1c7ab0adc1817355
+ks_exe_sha256=e338af95ad3b93e574e319a75b48d82cd03b1717c846eb7c722094641bf7d58d
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Speed exactly like the old bot: level 100+ or buff, slider 1-30 lower=faster, live slider, Adv Hunt no longer turns it off
+note=Combat Speed is its own switch again, separate from the Adv Hunt page speed; Auto Hunt ping box in the offline editor
