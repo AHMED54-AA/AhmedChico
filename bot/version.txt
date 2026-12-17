@@ -1,7 +1,7 @@
-ks_build=2026121403
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121403.zip
-ks_sha256=45bbcdd8ed87b3218da20b93677c0adf1514abf377422e65ad8158c94be52ab4
-ks_exe_sha256=9f25c745d8251c9f3e9127183cf80ab33eca1f5a503b7501e146869ff9e09423
+ks_build=2026121404
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121404.zip
+ks_sha256=df680fe41230d55ff0c32c9b4dc740e296f59df3087786dd4d6dec79de7dd1db
+ks_exe_sha256=5ce1e1a355f47a1b74b98c673c4d1743da526fbba07934af4f095feecde70d58
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=While the hero is dead, XP and Main Thread options wait for the revive like the old bot
+note=Break Deity no longer reported as not active; quieter window resize log
