@@ -1,3 +1,4 @@
+note=No false nothing-SENT warnings on accounts the bot engine does not drive
 note=Break Deity no longer reported as not active; quieter window resize log
 note=While the hero is dead, XP and Main Thread options wait for the revive like the old bot
 note=Revive in arena option and the warehouse 2nd password resend, like the old bot
