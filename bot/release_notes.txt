@@ -1,3 +1,4 @@
+note=Auto Revive works without Adv Hunt; Leveling Main Thread options run without the leveler like the old bot
 note=Offline editor Adv Hunt tab draws the route on the old bot map; Fast Loot reviewed again, same as the old bot
 note=Offline editor Map tab uses the old bot map; Auto Hunt gets his stop-on-map-change and assistant account options
 note=Normal Auto Hunt goes back to its hunting map like the old bot; the Map page draws hunt points on the old bot map

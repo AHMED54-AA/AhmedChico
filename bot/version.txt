@@ -1,7 +1,7 @@
-ks_build=2026121400
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121400.zip
-ks_sha256=da634c7bbac44c2cf6d72eeed5383b1c6a17e8c0b626e5e42bc6c7ca076d45b2
-ks_exe_sha256=b074ad1334d93ea27db1b468f38c754e851022ef88f9ec1bb7310d90dff227e7
+ks_build=2026121401
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121401.zip
+ks_sha256=1d8ec90681e493a76eac14be5b2fe0fd252b665416897f2d76741b7b03b4295c
+ks_exe_sha256=c365e1013b6a03ef5de74f58d35fb860bb3593c322bad8e2099bd4071eb109d7
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Offline editor Adv Hunt tab draws the route on the old bot map; Fast Loot reviewed again, same as the old bot
+note=Auto Revive works without Adv Hunt; Leveling Main Thread options run without the leveler like the old bot
