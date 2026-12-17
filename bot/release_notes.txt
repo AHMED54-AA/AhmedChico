@@ -1,3 +1,4 @@
+note=2026121390: Speed and the jump/walk packet clock now work exactly as in the old bot.
 note=2026121389: Close unattached pages now runs all the time, not only while an account waits in the queue.
 note=2026121388: Saddle holds the hunt centre where the hero stood; after a restart Start binds the open in-game page instead of opening a second one.
 note=2026121387: Saddle no longer holds the hunt centre on the start tile (it walked the hero back across the map).
