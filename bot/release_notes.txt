@@ -1,3 +1,4 @@
+note=While the hero is dead, XP and Main Thread options wait for the revive like the old bot
 note=Revive in arena option and the warehouse 2nd password resend, like the old bot
 note=Auto Revive works without Adv Hunt; Leveling Main Thread options run without the leveler like the old bot
 note=Offline editor Adv Hunt tab draws the route on the old bot map; Fast Loot reviewed again, same as the old bot
