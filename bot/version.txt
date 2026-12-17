@@ -1,7 +1,7 @@
-ks_build=2026121398
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121398.zip
-ks_sha256=600b85957eaaac052a07a10dd152d877a8733c9f0dd6f55c88e9dac4563ebe0e
-ks_exe_sha256=c54990c02b64c54a831efd4d4b20e653d4327ebcf3d89b63e3c96be91bb2099c
+ks_build=2026121399
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121399.zip
+ks_sha256=a5228e8edddb0a5633f1b80357ba6475210525ce16defebcd852d3efe4477668
+ks_exe_sha256=d5a5a1540993a17d75f9e8539d061b49bf688f0e4c757b5ab81b51d5601e03cd
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Normal Auto Hunt goes back to its hunting map like the old bot; the Map page draws hunt points on the old bot map
+note=Offline editor Map tab uses the old bot map; Auto Hunt gets his stop-on-map-change and assistant account options
