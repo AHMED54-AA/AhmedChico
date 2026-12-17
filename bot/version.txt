@@ -1,7 +1,7 @@
-ks_build=2026121393
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121393.zip
-ks_sha256=74315c0b6cd75495d7dd98c7893ec39cb67cd62411dacea2501a71af0164f68a
-ks_exe_sha256=ac632efb62923ee996ad363434c2cac1c965ea39792e0d0e466d6760a7473d4a
+ks_build=2026121394
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121394.zip
+ks_sha256=914bb776cd43e41a434edd61ab96df6228a3fbf8d49dea0f04f6b445f7b5e758
+ks_exe_sha256=df1d1db6c95b4f964872fcdb9e05fa2cae192ab47be0db486d5b9e0512497cc7
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121393: Auto Hunt and the packet clock work as in the old bot; new stop-at-ping box next to Auto Hunt.
+note=Fast Loot works like the old bot: jumps to the drop and picks it up at once.
