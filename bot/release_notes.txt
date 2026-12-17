@@ -1,3 +1,4 @@
+note=2026121381: closed pages no longer leave their workers running (threads grew to 1751 in a long run and the bot died).
 note=2026121380: Adv Hunt goes back to its hunting map when the account logs in on another map.
 note=2026121379: Items Search box (blue row, where it is, delete or move); item lists wrap instead of running off the page.
 note=2026121378: Items page restyled; new Use at list: when the bag is full enough the bot stops the hunt, goes to your spot, uses those items and comes back.

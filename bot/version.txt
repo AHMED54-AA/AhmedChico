@@ -1,7 +1,7 @@
-ks_build=2026121380
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121380.zip
-ks_sha256=cddda00477ce84334e897583ab59dea016f697931e6e91d0b9f695b538d260e0
-ks_exe_sha256=b1d6a0752977b80e8051a3fc5e7d025ec926be17e9c0ae8cc984283167932534
+ks_build=2026121381
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121381.zip
+ks_sha256=75f27a92d51fbdbfa0ac4c6c13a2fb49dc523904c749f4f5f0b6422c8ba55bdd
+ks_exe_sha256=9d680071b3e5126f1b7a7092d0e805f944719e6bcab697e5d57924278a3c29c2
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121380: Adv Hunt goes back to its hunting map when the account logs in on another map.
+note=2026121381: closed pages no longer leave their workers running (threads grew to 1751 in a long run and the bot died).
