@@ -1,7 +1,7 @@
-ks_build=2026121383
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121383.zip
-ks_sha256=b33a6e615951df55f464bbbdf9e2ba1e60fa57ff1176dbaa5d952aa3ceeb8d5a
-ks_exe_sha256=b31518cd081b59cfde247414dae33277689b00c553512cae9c478bfcbf67766d
+ks_build=2026121384
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121384.zip
+ks_sha256=ee3eaefee8f370deeb928be979e3bff7e91cd6484f37deb376fec16862648072
+ks_exe_sha256=d198b55804d28e280e1c1b3ac129f5f91b76e1aa5f7ffa81d9d228f42f465268
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121383: Use at puts the drawn hero on its real tile after each trip (no Ctrl+V needed).
+note=2026121384: Optimize Game no longer blocks the warehouse window (only the login pop-up 3891 is filtered).
