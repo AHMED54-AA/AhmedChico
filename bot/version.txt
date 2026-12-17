@@ -1,7 +1,7 @@
-ks_build=2026121376
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121376.zip
-ks_sha256=96d1efdbe68482c0ead5c72f87985603ded3dc0a224cac0f1369992e97be28b8
-ks_exe_sha256=3891ed2b85ddeaf6501167a1ee3dd5f39d8101614d19a1d4d49a043598eeac47
+ks_build=2026121377
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121377.zip
+ks_sha256=05272109eb05bb780060a24e6a076c866a339a271b39d069ce19c685fe2ca008
+ks_exe_sha256=d470678c946131b57a6371c0e06f192bce9dd94a3dc21fb1c9f4981c90414b8b
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121376: Silver spin gets a stop-at-silver box: plays until the silver reaches (or falls to) that amount.
+note=2026121377: the log now says when the game is slow to run, or never runs, a packet the bot sends.
