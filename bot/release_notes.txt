@@ -1,3 +1,4 @@
+note=2026121389: Close unattached pages now runs all the time, not only while an account waits in the queue.
 note=2026121388: Saddle holds the hunt centre where the hero stood; after a restart Start binds the open in-game page instead of opening a second one.
 note=2026121387: Saddle no longer holds the hunt centre on the start tile (it walked the hero back across the map).
 note=2026121386: Saddle keeps the hunt centre on its spot so the hero returns after each kill, like the old bot.

@@ -1,7 +1,7 @@
-ks_build=2026121388
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121388.zip
-ks_sha256=6bf95c1f9f2863290ee4d46a4234da76099e836fac2927af6407b7e23cbf6256
-ks_exe_sha256=4f27ddd30f3211144886fc81e613a5b15df4654611bd765975922a7a89903ba0
+ks_build=2026121389
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121389.zip
+ks_sha256=00df5b650c551f22169ff5473d4f120e5afdd92fc4c77b15ea245f5f50fdc097
+ks_exe_sha256=6088a0403cc5ae327f8b8704c8864e34c769cae348b995c50269fdc9dc0ebc27
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121388: Saddle holds the hunt centre where the hero stood; after a restart Start binds the open in-game page instead of opening a second one.
+note=2026121389: Close unattached pages now runs all the time, not only while an account waits in the queue.
