@@ -1,7 +1,7 @@
 ks_build=2026121384
 ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121384.zip
-ks_sha256=ee3eaefee8f370deeb928be979e3bff7e91cd6484f37deb376fec16862648072
-ks_exe_sha256=d198b55804d28e280e1c1b3ac129f5f91b76e1aa5f7ffa81d9d228f42f465268
+ks_sha256=5f873758dc7864602ba85fe5c597f8d9d01fd2860d29a160e2e26d7833a6c2ba
+ks_exe_sha256=6053af7d70ab06e9e29026de264aacc69f6af0b5ec3838b3f5da463f3e7a916e
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=2026121384: Optimize Game no longer blocks the warehouse window (only the login pop-up 3891 is filtered).
+note=2026121384: old bot One Hit Attack + Attack Delay added; warehouse opens with Optimize Game on.
