@@ -1,3 +1,4 @@
+note=Offline editor Adv Hunt tab draws the route on the old bot map; Fast Loot reviewed again, same as the old bot
 note=Offline editor Map tab uses the old bot map; Auto Hunt gets his stop-on-map-change and assistant account options
 note=Normal Auto Hunt goes back to its hunting map like the old bot; the Map page draws hunt points on the old bot map
 note=Fast Loot now logs what it does every 30 s (calls, jumps, picks) so its speed can be measured
