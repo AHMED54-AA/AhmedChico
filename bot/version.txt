@@ -1,7 +1,7 @@
-ks_build=2026121397
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121397.zip
-ks_sha256=e4b4ca7e02b778c29c21efe0189e248200a29a7c201db0da03c1fb21dcaabf85
-ks_exe_sha256=c77a5936f47e5c1a110ce5b6444226db8880dea439b3c6e00224dced1b3e900b
+ks_build=2026121398
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121398.zip
+ks_sha256=600b85957eaaac052a07a10dd152d877a8733c9f0dd6f55c88e9dac4563ebe0e
+ks_exe_sha256=c54990c02b64c54a831efd4d4b20e653d4327ebcf3d89b63e3c96be91bb2099c
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Fast Loot now logs what it does every 30 s (calls, jumps, picks) so its speed can be measured
+note=Normal Auto Hunt goes back to its hunting map like the old bot; the Map page draws hunt points on the old bot map
