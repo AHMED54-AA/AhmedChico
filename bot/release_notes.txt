@@ -1,3 +1,4 @@
+note=Adv Hunt: Slow hit now really slows the swings (it was ignored); hunt log shows the real swing gap
 note=Online Accounts: old bot main grid columns and colours
 note=Profiles grid: old sizes back, keeps the new style and Time column
 note=Profiles + Online Accounts: old-bot look, Time column, live timer, less lag
