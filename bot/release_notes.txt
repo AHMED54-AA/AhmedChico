@@ -1,3 +1,4 @@
+note=Silver spin: no more long stalls (server ignores too-fast spins; gap backs off), Stop+Start no longer runs two loops
 note=Silver spin: quicker answer check, gap box (default 1200 ms), answer time in the log
 note=Items page: Use at and Silver spin no longer slide out of view while spinning
 note=Loot page drawn like the in-game auto pickup panel
