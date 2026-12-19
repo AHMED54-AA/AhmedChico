@@ -1,3 +1,4 @@
+note=Adv Hunt map: a click walks the whole path again, one jump after the other
 note=Adv Hunt: Hide actions hides every hit on your screen (yours, monsters, players); kills still show
 note=Items page: cards line up edge to edge, lists 5 in a row or 3 + 2
 note=Hide my hit works while hunting: own swings hidden on your screen, kills still show
