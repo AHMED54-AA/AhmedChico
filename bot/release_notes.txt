@@ -1,3 +1,4 @@
+note=Hide my hit works while hunting: own swings hidden on your screen, kills still show
 note=Online Accounts: rows coloured by state again (green online, red offline)
 note=Adv Hunt: Slow hit now really slows the swings (it was ignored); hunt log shows the real swing gap
 note=Online Accounts: old bot main grid columns and colours

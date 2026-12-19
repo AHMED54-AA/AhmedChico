@@ -1,7 +1,7 @@
-ks_build=2026121418
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121418.zip
-ks_sha256=3335e297dacad69b42159047956e38ee09f8b4293818c46e1172bcd39219921e
-ks_exe_sha256=691a03bb79fa74643abaf5258d23b2ff67fbe2e89a6ce42273a8738b12b6dc04
+ks_build=2026121419
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121419.zip
+ks_sha256=5fe562e8f6b4025d0ab1ea1df9d1747843070494d9df5f8ad8bc8e8a4037bddd
+ks_exe_sha256=6f2c763ff2e0bc08ec0615dfd12fccb2b9685c5a1bdee3df19461f192b560012
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Online Accounts: rows coloured by state again (green online, red offline)
+note=Hide my hit works while hunting: own swings hidden on your screen, kills still show
