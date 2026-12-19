@@ -1,3 +1,4 @@
+note=Silver spin: quicker answer check, gap box (default 1200 ms), answer time in the log
 note=Items page: Use at and Silver spin no longer slide out of view while spinning
 note=Loot page drawn like the in-game auto pickup panel
 note=Items page redesigned: tinted cards, colored lists with counts
