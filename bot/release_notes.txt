@@ -1,3 +1,4 @@
+note=Combat page grouped into boxes; Old engine removed
 note=Normal hunt: map links load without the leveler, hunt stays off until the walk back ends
 note=No false nothing-SENT warnings on accounts the bot engine does not drive
 note=Break Deity no longer reported as not active; quieter window resize log
