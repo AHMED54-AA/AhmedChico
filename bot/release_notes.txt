@@ -1,3 +1,4 @@
+note=Profiles grid: old sizes back, keeps the new style and Time column
 note=Profiles + Online Accounts: old-bot look, Time column, live timer, less lag
 note=Silver spin: gap box keeps the pace the server accepted; default gap 900 ms
 note=Silver spin: no more long stalls (server ignores too-fast spins; gap backs off), Stop+Start no longer runs two loops
