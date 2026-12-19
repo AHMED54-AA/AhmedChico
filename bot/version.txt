@@ -1,7 +1,7 @@
-ks_build=2026121420
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121420.zip
-ks_sha256=1b3e310915d791e1e1c08861bf389db82f856498e54196c62677f653a2f84383
-ks_exe_sha256=7ff91cc01e4b027e4dd029ab46bdb5eff848c769fa44052f2a85cb6f814f70b8
+ks_build=2026121421
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121421.zip
+ks_sha256=41c9b724988360aba059c48ff79ae8b5a6603186fe4501de2e4a66b385ebc20e
+ks_exe_sha256=b9bc33e3538d8c1d89cb2d93109ab0cf47c0e821b615545b1b25c31529ffbddf
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Items page: cards line up edge to edge, lists 5 in a row or 3 + 2
+note=Adv Hunt: Hide actions hides every hit on your screen (yours, monsters, players); kills still show
