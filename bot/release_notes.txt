@@ -1,3 +1,4 @@
+note=Profiles + Online Accounts: old-bot look, Time column, live timer, less lag
 note=Silver spin: gap box keeps the pace the server accepted; default gap 900 ms
 note=Silver spin: no more long stalls (server ignores too-fast spins; gap backs off), Stop+Start no longer runs two loops
 note=Silver spin: quicker answer check, gap box (default 1200 ms), answer time in the log
