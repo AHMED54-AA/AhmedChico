@@ -1,7 +1,7 @@
-ks_build=2026121408
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121408.zip
-ks_sha256=7e9047085d4b2a003ea3e1b0bbef3a686a8761dd3e86c98e0ac53714720722c2
-ks_exe_sha256=3de2ec04db58bb5f986c08d02953041105499cd20b9592e5b81bd4d516825a91
+ks_build=2026121409
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121409.zip
+ks_sha256=4a8da8979d4cad31af01f89f3124ba688e4ec82f0969f38f50c0c36b22c1d245
+ks_exe_sha256=aa2504bd162b6b86048bd4c4ee6ca18ba07f62423f16df8544d56533be9aa7e5
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Items page redesigned: tinted cards, colored lists with counts
+note=Loot page drawn like the in-game auto pickup panel

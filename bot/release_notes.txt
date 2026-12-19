@@ -1,3 +1,4 @@
+note=Loot page drawn like the in-game auto pickup panel
 note=Items page redesigned: tinted cards, colored lists with counts
 note=Combat page grouped into boxes; Old engine removed
 note=Normal hunt: map links load without the leveler, hunt stays off until the walk back ends
