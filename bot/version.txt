@@ -1,7 +1,7 @@
-ks_build=2026121415
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121415.zip
-ks_sha256=aee00cfd00c647bd455b78ebd41c4cd19990d572721773e5dd994d613cfaabeb
-ks_exe_sha256=e2adf8fd9aaaec007ef8fb52c1e04fc53f648f1892eb56bc9ec245c5ee0d98c4
+ks_build=2026121416
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121416.zip
+ks_sha256=819fdd1ae5af844232df57eea99da0bc61813d76ee14babba96cdc23b6463a89
+ks_exe_sha256=c3cd1a889ea4e2f42499dc303689b63f5de9a8d601e5adc4f10ffad58ea88b6d
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Profiles grid: old sizes back, keeps the new style and Time column
+note=Online Accounts: old bot main grid columns and colours

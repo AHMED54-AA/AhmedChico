@@ -1,3 +1,4 @@
+note=Online Accounts: old bot main grid columns and colours
 note=Profiles grid: old sizes back, keeps the new style and Time column
 note=Profiles + Online Accounts: old-bot look, Time column, live timer, less lag
 note=Silver spin: gap box keeps the pace the server accepted; default gap 900 ms
