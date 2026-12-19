@@ -1,7 +1,7 @@
-ks_build=2026121422
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121422.zip
-ks_sha256=10473fa63271668853be182be9186d670e85f2eef028f69492b1e8678c1ff727
-ks_exe_sha256=68fe8b23a88a000a1fb90a1e7b9d1a37b29c48071dfbd67aeff3dc6cfff2c357
+ks_build=2026121423
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121423.zip
+ks_sha256=0aa99db0351ea396f9772ec2491f118218032779e060844c99b886af2f914cab
+ks_exe_sha256=02b0d8beb91a4f23a1d2e73267d6dc27509ef20388b2d5eebd5af34c762079ff
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Adv Hunt map: a click walks the whole path again, one jump after the other
+note=Remove Away sends the tile the server knows, not the game tile (DC fix)
