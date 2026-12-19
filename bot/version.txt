@@ -1,7 +1,7 @@
-ks_build=2026121405
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121405.zip
-ks_sha256=3b64c41029c704565c595d7def5c18b5fa3dac91016f3314baff05e4fc68f5fc
-ks_exe_sha256=2e420b5690b138350502040244e79ad1ce80062ccba647260322c1933237baa9
+ks_build=2026121406
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121406.zip
+ks_sha256=05da26c1aae989e098e6cec7fb926835f40776d1894bce1cd3dbd24dcfb0659a
+ks_exe_sha256=f65d4a5aebbf0cfa4ab749a6e0209eb5b7b65a108fab193cb550e0eed0f5292e
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=No false nothing-SENT warnings on accounts the bot engine does not drive
+note=Normal hunt: map links load without the leveler, hunt stays off until the walk back ends

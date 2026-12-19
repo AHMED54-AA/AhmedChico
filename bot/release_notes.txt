@@ -1,3 +1,4 @@
+note=Normal hunt: map links load without the leveler, hunt stays off until the walk back ends
 note=No false nothing-SENT warnings on accounts the bot engine does not drive
 note=Break Deity no longer reported as not active; quieter window resize log
 note=While the hero is dead, XP and Main Thread options wait for the revive like the old bot
