@@ -1,3 +1,4 @@
+note=Adv Hunt route: band shows hunt width, arrows show walk direction, start and end dots
 note=Remove Away sends the tile the server knows, not the game tile (DC fix)
 note=Adv Hunt map: a click walks the whole path again, one jump after the other
 note=Adv Hunt: Hide actions hides every hit on your screen (yours, monsters, players); kills still show
