@@ -1,7 +1,7 @@
-ks_build=2026121430
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121430.zip
-ks_sha256=a44e7901465db0b2e57b4952c5e5d01b295c2d1782f9c2d07f8020eaac964764
-ks_exe_sha256=609ae8a18be8023828621bc7d038f23d987c52dacc3a391e51f3590a375794d5
+ks_build=2026121431
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121431.zip
+ks_sha256=e933771ef0eca4faa43a4c443edbda31473792dff80699730167945e0c9b738f
+ks_exe_sha256=82ef6e9d8168d37953eaaabbe08e9221820555932d20333ae7a28ada5bda9204
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Game Auto Hunt held off while Adv Hunt runs (old bot rule)
+note=Game own Auto Hunt turned off while Adv Hunt runs, also when no bot hook started it
