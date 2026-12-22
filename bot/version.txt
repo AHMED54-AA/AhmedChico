@@ -1,7 +1,7 @@
-ks_build=2026121426
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121426.zip
-ks_sha256=80e72e9017e5dad9807845c11cf1466d4259f8895c61bb5d6273be530b6170af
-ks_exe_sha256=6b585ef368885d6b1390aabc9a567320adb1b7be3b40a0a76460424d8b7a1256
+ks_build=2026121427
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121427.zip
+ks_sha256=db08a0b2200761b3e912ab5b2912253cab51df0a2a4954718df7f6d9b0f06f01
+ks_exe_sha256=bb26c0ee5b943019bc8e6f0e7a5aa13782577916e6b9d687e21a02011ee24250
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Map on high-memory PCs, long usernames, thread and image leaks fixed
+note=Fewer DCs: jumps wait for their own answer; Stay in place waits during Adv Hunt; route crosses bridges; loot far fix
