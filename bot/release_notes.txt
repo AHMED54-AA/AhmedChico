@@ -1,3 +1,4 @@
+note=DC rest rule counts drops again; Counter Attack jumps from the server tile
 note=DC file now says who closed the game link: server or game
 note=Fewer DCs: jumps wait for their own answer; Stay in place waits during Adv Hunt; route crosses bridges; loot far fix
 note=Map on high-memory PCs, long usernames, thread and image leaks fixed

@@ -1,7 +1,7 @@
-ks_build=2026121428
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121428.zip
-ks_sha256=b41b5b51c5d48d4e10f511133b701891375282696860dd45e699aa51f4fc7e42
-ks_exe_sha256=3bd8841ef1f06c6582e876bf773f183722db28deb2dbaf042418d084a4a430be
+ks_build=2026121429
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121429.zip
+ks_sha256=7c1bcf830c2640f4d0acb282f130b0ada27c7a0941044d17589fecb81ad6fa32
+ks_exe_sha256=6a5384514e17274308d87f93b53d229fc585541b21c7f7763c37e7304527080d
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=DC file now says who closed the game link: server or game
+note=DC rest rule counts drops again; Counter Attack jumps from the server tile
