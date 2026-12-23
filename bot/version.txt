@@ -1,7 +1,7 @@
-ks_build=2026121438
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121438.zip
-ks_sha256=00e9c3a729c4902a3fa4a7af5e13cd2de39d42deddfeed037a3d54f495196144
-ks_exe_sha256=73f89dfefe83ee24c6f57a7796345206a77aa087d313194d4e4649b00a058256
+ks_build=2026121439
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121439.zip
+ks_sha256=dd74da98fc3cb4a7b2e3825db2303cd501d8b9eb345cbc108504245b3694bca6
+ks_exe_sha256=ca0631b4670ca4700b3ee702466a31dcfe651d006a26a21f36557b0ad3ee7291
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Combat speed runs only while XP skill or Celestial is on
+note=Saddle map-change jump keeps the same jump speed as every packet jump
