@@ -1,3 +1,4 @@
+note=Jump speed (Slow jump) now paces every packet jump; new Random jump box; both off by default
 note=Leveling tab hidden (Settings - Pages - Show the Leveling tab brings it back)
 note=Adv Hunt: a silent packet feed is repaired or the client restarted (accounts sat idle for hours)
 note=Map: loads on map change, frees memory when hidden, new look for you, monsters and area
