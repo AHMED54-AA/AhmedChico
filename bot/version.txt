@@ -1,7 +1,7 @@
-ks_build=2026121433
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121433.zip
-ks_sha256=ba3208dc8ba49796011d1414118fc5770c7c22480958bb909a66e668e23019a5
-ks_exe_sha256=9ac063f319ec841cf5513a2e76bf848dc2738126d7bf2f5933bf30faaba9232b
+ks_build=2026121434
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121434.zip
+ks_sha256=5d2748998b60dd78ba954bffab1fb5c3b9be68516985ea962cdf74475882c2fe
+ks_exe_sha256=6e05a6b00d6ce72295c3f777a1a39a51184f28adc5b5b2f0323cbd5c2a4944a9
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Adv Hunt: a silent packet feed is repaired or the client restarted (accounts sat idle for hours)
+note=Leveling tab hidden (Settings - Pages - Show the Leveling tab brings it back)
