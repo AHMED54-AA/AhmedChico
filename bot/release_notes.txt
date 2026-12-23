@@ -1,3 +1,4 @@
+note=Slow jump, Slow hit and Speed by buffs apply to every packet jump and hit; the slower one wins
 note=Saddle map-change jump keeps the same jump speed as every packet jump
 note=Combat speed runs only while XP skill or Celestial is on
 note=Speed by buffs also paces the script hunt native jumps
