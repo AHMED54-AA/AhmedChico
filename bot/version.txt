@@ -1,7 +1,7 @@
-ks_build=2026121432
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121432.zip
-ks_sha256=fadf8971a4cad53eb519fb171a115df8c00fc92579eb538df4f7fa7db5030a2b
-ks_exe_sha256=a7ead71ab0bddcf57e47fa9fca986f87e7bd498bf14b328f2757655e561aac82
+ks_build=2026121433
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121433.zip
+ks_sha256=ba3208dc8ba49796011d1414118fc5770c7c22480958bb909a66e668e23019a5
+ks_exe_sha256=9ac063f319ec841cf5513a2e76bf848dc2738126d7bf2f5933bf30faaba9232b
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Map: loads on map change, frees memory when hidden, new look for you, monsters and area
+note=Adv Hunt: a silent packet feed is repaired or the client restarted (accounts sat idle for hours)

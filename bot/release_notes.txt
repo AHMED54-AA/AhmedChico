@@ -1,3 +1,4 @@
+note=Adv Hunt: a silent packet feed is repaired or the client restarted (accounts sat idle for hours)
 note=Map: loads on map change, frees memory when hidden, new look for you, monsters and area
 note=Game own Auto Hunt turned off while Adv Hunt runs, also when no bot hook started it
 note=Game Auto Hunt held off while Adv Hunt runs (old bot rule)
