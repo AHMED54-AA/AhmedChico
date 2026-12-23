@@ -1,4 +1,5 @@
 note=Slow jump and Slow hit on Adv Hunt are the only speed controls; Speed by buffs hidden
+note=Slow jump and Slow hit on Adv Hunt are the only speed controls; Speed by buffs hidden
 note=A monster the server reports killed leaves the hunt at once -- no more hits on the corpse
 note=Slow jump, Slow hit and Speed by buffs apply to every packet jump and hit; the slower one wins
 note=Saddle map-change jump keeps the same jump speed as every packet jump
