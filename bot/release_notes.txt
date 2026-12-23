@@ -1,3 +1,4 @@
+note=Adv Hunt: Slow jump and Slow hit sliders on their own lines so they always show
 note=Slow jump and Slow hit on Adv Hunt are the only speed controls; Speed by buffs hidden
 note=Slow jump and Slow hit on Adv Hunt are the only speed controls; Speed by buffs hidden
 note=A monster the server reports killed leaves the hunt at once -- no more hits on the corpse
