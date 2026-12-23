@@ -1,7 +1,7 @@
-ks_build=2026121441
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121441.zip
-ks_sha256=f26e05b7591982357d15fb5bdbb50d577e4a3918f8343028b51353adddb42a5c
-ks_exe_sha256=f13a996e6784c26546a62f747617bcb8fe97a297a6a904654d415dd4bac30dbf
+ks_build=2026121442
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121442.zip
+ks_sha256=f141dc3b799c682a15278b9ee32e7d44ced396c362391d2515cbae73c328ae98
+ks_exe_sha256=407d7e101eef89b341d7c21e65193fe16a9e0a91c76eb02e927a982636b2c59d
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=A monster the server reports killed leaves the hunt at once -- no more hits on the corpse
+note=Slow jump and Slow hit on Adv Hunt are the only speed controls; Speed by buffs hidden
