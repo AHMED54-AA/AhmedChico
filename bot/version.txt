@@ -1,7 +1,7 @@
-ks_build=2026121437
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121437.zip
-ks_sha256=9ba43e1017fc915d0449557616a85d5cccf428491c0ee8e97477a609be647497
-ks_exe_sha256=f6d564f911ecbf27a1dbf4e96eedf98add74b38e1f0662684405255fe7745950
+ks_build=2026121438
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026121438.zip
+ks_sha256=00e9c3a729c4902a3fa4a7af5e13cd2de39d42deddfeed037a3d54f495196144
+ks_exe_sha256=73f89dfefe83ee24c6f57a7796345206a77aa087d313194d4e4649b00a058256
 cq_build=2026121001
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026121001.zip
 cq_sha256=1c9629e3ce79d861ee5087d38cc941d0af5d987662208a5bd3a73c1d4edb67c4
@@ -9,4 +9,4 @@ cq_exe_sha256=a625d98ed09e8529736ad6ca2a1b49ce2f65bae73e228b8490c9bdc8c71113be
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Speed by buffs also paces the script hunt native jumps
+note=Combat speed runs only while XP skill or Celestial is on
