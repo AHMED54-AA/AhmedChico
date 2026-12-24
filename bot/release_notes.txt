@@ -1,3 +1,4 @@
+note=3130 client: fixed the delete/reborn extra field offset (0x3F0 -> 0x418) missed in the first 3130 pass; bot Conquer.exe unchanged
 note=3130 client: bot retargeted to patch 3130 (new struct offsets); the bot Conquer.exe is the 3130 build with anti-DC and the anti-cheat neutralised
 note=Speed by buffs table is back: when on it sets jump and hit speed, else Slow jump and Slow hit
 note=Adv Hunt: Slow jump and Slow hit sliders on their own lines so they always show
