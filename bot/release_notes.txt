@@ -1,3 +1,4 @@
+note=3130 bot Conquer.exe: multi-client cap raised to 150, XP skills allowed while hung up
 note=3130 bot Conquer.exe: multi-client cap raised 10 -> 64, and XP skills allowed while hung up
 note=3130 client: fixed the delete/reborn extra field offset (0x3F0 -> 0x418) missed in the first 3130 pass; bot Conquer.exe unchanged
 note=3130 client: bot retargeted to patch 3130 (new struct offsets); the bot Conquer.exe is the 3130 build with anti-DC and the anti-cheat neutralised
