@@ -1,7 +1,7 @@
-ks_build=2026122512
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026122512.zip
-ks_sha256=9d3dd939d1f94b9f926455b65e02d956b4f48c6c507dd7cdbb50ba2aae9ea685
-ks_exe_sha256=a1af7e6ffcbf48e18b73df5e65492d5b52d87ab46b1382aceeedd12af797d855
+ks_build=2026122603
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026122603.zip
+ks_sha256=a46ea6b7c7579110027f54f38153363d7dbb909f7352e113f9f08e2dd60df547
+ks_exe_sha256=29f3021c9ae03181e8abe187e07e9aa3e4059fbd1548f49e2ebcafa1aaee4621
 cq_build=2026122403
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026122403.zip
 cq_sha256=248f5c6be6a591226c86404ba52b173b5e05ca011673e57eee8088f7df47392f
@@ -9,4 +9,4 @@ cq_exe_sha256=553741804bd8632b4baa6fdbf9a526472400a5155afc877c84953df4e04f871d
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=Accounts page: pick the Windows user when adding accounts; Start also moves an account that is already open
+note=Profiles page: tick accounts, press Win user, pick the Windows user, Start. How-to video is in the program folder
