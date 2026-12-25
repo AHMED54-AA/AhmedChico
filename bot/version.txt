@@ -1,7 +1,7 @@
-ks_build=2026122502
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026122502.zip
-ks_sha256=132c90d02b49325b244e8293366fc5990740d0102e7ca3aaaad6db7fafeb8bec
-ks_exe_sha256=052551a08bda9c9b9681a3b2f772e1da527d840af7b25f259c5cee47fbad1283
+ks_build=2026122503
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026122503.zip
+ks_sha256=3ad27fb08543a880aabaf96416edbe89e9279e7dd65b9c2ee2bd31b130cec696
+ks_exe_sha256=860891775dc63733d33f6a965309ba5743cb6eb891c6fcd63bb06b7b75c7b142
 cq_build=2026122403
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026122403.zip
 cq_sha256=248f5c6be6a591226c86404ba52b173b5e05ca011673e57eee8088f7df47392f
@@ -9,4 +9,4 @@ cq_exe_sha256=553741804bd8632b4baa6fdbf9a526472400a5155afc877c84953df4e04f871d
 setup_build=2026112804
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026112804.exe
 setup_sha256=ca5b258dea3077682645f5da32b7121cbaffb8890cf7328e3d50a6f81085be00
-note=3130: shows the account name again (the name globals were stale on this build and read garbage)
+note=3130: name now AOB-resolved and shown exactly like the game (was reading a scratch buffer)
