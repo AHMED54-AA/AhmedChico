@@ -1,9 +1,9 @@
-build=2026122701
+build=2026122702
 client=3130
-url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/conquer/Conquer_2026122701.zip
-sha256=9722dcec2ce6b6de1f3bddc5750e1d13173a5be6480390cc1843f6d11d3655b6
-exe_sha256=1ec1acbfb166c436dc2d58fe21ffebd50799799c466c0d79cd4a19a3d77b5272
-note=Client now re-checks the licence every 5 minutes, so a ban takes effect mid-session without a restart.
+url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/conquer/Conquer_2026122702.zip
+sha256=5c5e05ab1d471babd76fa4b24868657a7c007e633388d45408a47d8de3534e19
+exe_sha256=7749573962a90274deb849453c7fa4f582610f9ae7469c7aa1196f0aa6e00123
+note=Fixes licence checks that refused or closed an allowed PC.
 setup_build=2026122701
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/conquer/Conquer_Setup_2026122701.exe
 setup_sha256=e184e0ebbf7a30f6c3990112f46fdebdf235b3638afdeedc65962bb162f6145c
