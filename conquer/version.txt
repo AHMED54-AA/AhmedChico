@@ -1,9 +1,9 @@
-build=2026122702
+build=2026122703
 client=3130
-url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/conquer/Conquer_2026122702.zip
-sha256=5c5e05ab1d471babd76fa4b24868657a7c007e633388d45408a47d8de3534e19
-exe_sha256=7749573962a90274deb849453c7fa4f582610f9ae7469c7aa1196f0aa6e00123
-note=Fixes licence checks that refused or closed an allowed PC.
+url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/conquer/Conquer_2026122703.zip
+sha256=6718f536cdf5955eda39bda2a947e5ab8be5d95d90c1c1e4e1d2db7afeacb6ea
+exe_sha256=d5eb693b44aadd4c70d21f0f70379c7837500021490dd530271cd85a8494eee2
+note=Licence check always reads the newest list.
 setup_build=2026122702
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/conquer/Conquer_Setup_2026122702.exe
 setup_sha256=470663c474eee0f51a937ab1a2d13e77c0f9f3448969fa82cceb03e296cacd3c
