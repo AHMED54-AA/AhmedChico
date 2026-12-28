@@ -1,9 +1,9 @@
-build=2026122703
+build=2026122801
 client=3130
-url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/conquer/Conquer_2026122703.zip
-sha256=6718f536cdf5955eda39bda2a947e5ab8be5d95d90c1c1e4e1d2db7afeacb6ea
-exe_sha256=d5eb693b44aadd4c70d21f0f70379c7837500021490dd530271cd85a8494eee2
-note=Licence check always reads the newest list.
+url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/conquer/Conquer_2026122801.zip
+sha256=ccaef0548c1b21564503db9f1e2733ad28b0164ec4c96e477af28c9b46505618
+exe_sha256=dbec8b1590495ef312d78b1e2f9d34de9fa07079ee2ae09e2f03bc4dffc4983d
+note=Fixed the crash after a few minutes of play.
 setup_build=2026122702
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/conquer/Conquer_Setup_2026122702.exe
 setup_sha256=470663c474eee0f51a937ab1a2d13e77c0f9f3448969fa82cceb03e296cacd3c
