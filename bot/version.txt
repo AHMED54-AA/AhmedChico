@@ -1,7 +1,7 @@
-ks_build=2026122901
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026122901.zip
-ks_sha256=4b66956bba96e2d3dd28816dbbacb0133e4d5a4f717e9b3ff48c088cedc919bf
-ks_exe_sha256=ec52519c9d9ab39cff3a69400183ebb6dc3d834bef42bd797c7e7a60b131b02e
+ks_build=2026122903
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2026122903.zip
+ks_sha256=c0721bb68a7f4ab3036f0c79f42c7d6c992bccbaedf5aee47eb8c8047a91a6fa
+ks_exe_sha256=a7ed6302312ad0f67faaa567092b47427dc21868856ee28ec95a56615c348a2b
 cq_build=2026122403
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026122403.zip
 cq_sha256=248f5c6be6a591226c86404ba52b173b5e05ca011673e57eee8088f7df47392f
@@ -9,4 +9,4 @@ cq_exe_sha256=553741804bd8632b4baa6fdbf9a526472400a5155afc877c84953df4e04f871d
 setup_build=2026122703
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026122703.exe
 setup_sha256=17a9c2bbafb3b1beae80032fc5034cb6038a4b0d052df86cdf84e2f74a6a4a18
-note=Fixed wrong long jumps that dropped accounts, saved logins no longer lost after a power cut.
+note=Safer client start-up, Create Character fixed on client 3132.
