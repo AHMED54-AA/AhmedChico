@@ -1,7 +1,7 @@
-ks_build=2027010104
-ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2027010104.zip
-ks_sha256=eba9e1a85ccf951c7f87806d2c363c04bcaa2c5bfc7ed1d725cedd0c835e5084
-ks_exe_sha256=f7c9e4e5b408deece3aea150f530ddf8a5e0c718b9da8985ef1fc9699ba5a081
+ks_build=2027010105
+ks_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/KingSlayer_2027010105.zip
+ks_sha256=44c7dcf1c3ca17db7c664b8a8e733660b979ac9c139b61823486fe3159767b10
+ks_exe_sha256=7da16b7b8bbfdb5448f6781642216e2df78d37e31bac59d50700794a561242b2
 cq_build=2026122905
 cq_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Conquer_2026122905.zip
 cq_sha256=ee724c15bc9d651379bd8391bf07db02f2f3d3b0ad5780af04880389838d3ded
@@ -9,4 +9,4 @@ cq_exe_sha256=fd2d50828d60e45af13ae76dd41af9b04a9dad9712a8cd4f9423a478a677627a
 setup_build=2026122906
 setup_url=https://raw.githubusercontent.com/AHMED54-AA/AhmedChico/main/bot/Bot_Setup_2026122906.exe
 setup_sha256=67e317e8d694a31fb08952f155e660e8393270f254bf44981723a03f6c1c2a35
-note=XP skill casts the one the hero really has (and keeps it after a relogin); arena and gear code unchanged; memory trim off the UI thread. Update-loop fix from 2026122906 included.
+note=Licence reads from the sheet only now; the master-key password no longer skips the check. Admin/owner comes from the sheet role column.
